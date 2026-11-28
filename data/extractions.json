@@ -1695,5 +1695,71 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1005210/000119312526477186/sph-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1005210/000119312526477186/0001193125-26-477186-index.htm",
     "saved_at": "2026-11-27T06:08:14+08:00"
+  },
+  {
+    "cik": "1333822",
+    "company": "SemiLEDs Corp",
+    "accession": "0001193125-26-479475",
+    "release_date": "2026-11-27",
+    "period_end": "2026-08-31",
+    "period_label": "quarter ended 31 August 2026",
+    "figures": {
+      "revenue": {
+        "value": 6.416,
+        "unit": "USD millions",
+        "quote": "Revenues, net | $ | 6,416"
+      },
+      "operating_income": {
+        "value": 0.454,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 454"
+      },
+      "net_income": {
+        "value": 0.64,
+        "unit": "USD millions",
+        "quote": "Net income (loss) attributable to SemiLEDs stockholders | $ | 640"
+      },
+      "diluted_eps": {
+        "value": 0.08,
+        "unit": "USD per share",
+        "quote": "Basic and diluted | $ | 0.08"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Fourth-quarter revenue fell to $6.4 million from $9.1 million in the third quarter.",
+        "quote": "Revenue for the fourth quarter of fiscal 2026 was $6.4 million, compared to $9.1 million in the third quarter of fiscal 2026."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin fell to 23% from 27%, and operating margin fell to 7% from 16%, against the third quarter.",
+        "quote": "GAAP gross margin for the fourth quarter of fiscal 2026 decreased to 23%, compared to 27% for the third quarter of fiscal 2026. Operating margin for the fourth quarter of fiscal 2026 decreased to 7%, compared to 16% for the third quarter of fiscal 2026."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "Net income for fiscal 2026 was $817 thousand, against a net loss of $1.1 million in fiscal 2025.",
+        "quote": "GAAP net income attributable to SemiLEDs stockholders for fiscal year 2026 was $817 thousand, or $0.10 per diluted share, compared to a net loss of $1.1 million, or $(0.15) per diluted share, in fiscal year 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company expects more buy-sell equipment orders in fiscal 2027 and says revenue may vary significantly over future quarters.",
+        "quote": "As a result of these purchase orders and the associated uncertainty of the business, the Company’s revenue, cost of revenues, receivables, inventories and customer deposits may vary significantly over future quarters."
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The release reports lower quarterly revenue and margins and warns that results may vary significantly because of uncertainty in the business."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1333822-0001193125-26-479475.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/leds-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
+    "saved_at": "2026-11-29T06:07:54+08:00"
   }
 ]
