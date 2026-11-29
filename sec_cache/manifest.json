@@ -1,88 +1,64 @@
 {
-  "fetched_at": "2026-11-28T11:30:11+08:00",
+  "fetched_at": "2026-11-29T09:58:26+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-26",
-    "end": "2026-11-27",
+    "start": "2026-11-27",
+    "end": "2026-11-28",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 16,
-  "answered": 15,
+  "requests": 12,
+  "answered": 11,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-11-27",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-11-28",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 172 ms"
+      "detail": "HTTP 200, 2 KB in 176 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 147 ms"
+      "detail": "HTTP 200, 148 KB in 46 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 100 ms"
+      "detail": "HTTP 200, 156 KB in 18 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 92 ms"
-    },
-    {
-      "name": "SemiLEDs Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/index.json",
-      "ok": true,
-      "detail": "HTTP 200, 1 KB in 38 ms"
-    },
-    {
-      "name": "SemiLEDs Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/leds-ex99_1.htm",
-      "ok": true,
-      "detail": "HTTP 200, 284 KB in 178 ms"
+      "detail": "HTTP 200, 153 KB in 33 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 165 ms"
+      "detail": "HTTP 200, 3,175 KB in 32 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 204 ms"
+      "detail": "HTTP 200, 4,447 KB in 28 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 131 ms"
-    },
-    {
-      "name": "SemiLEDs Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001333822.json",
-      "ok": true,
-      "detail": "HTTP 200, 2,332 KB in 126 ms"
-    },
-    {
-      "name": "StoneX Group Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000913760.json",
-      "ok": true,
-      "detail": "HTTP 200, 4,734 KB in 210 ms"
+      "detail": "HTTP 200, 2,745 KB in 26 ms"
     },
     {
       "name": "Ellington Credit Co company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001560672.json",
       "ok": true,
-      "detail": "HTTP 200, 1,539 KB in 443 ms"
+      "detail": "HTTP 200, 1,539 KB in 131 ms"
     },
     {
       "name": "PermRock Royalty Trust company facts",
@@ -94,36 +70,32 @@
       "name": "Zscaler, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001713683.json",
       "ok": true,
-      "detail": "HTTP 200, 1,983 KB in 133 ms"
+      "detail": "HTTP 200, 1,983 KB in 289 ms"
     },
     {
       "name": "BEST BUY CO INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764478.json",
       "ok": true,
-      "detail": "HTTP 200, 3,958 KB in 148 ms"
+      "detail": "HTTP 200, 3,958 KB in 326 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 146 ms"
+      "detail": "HTTP 200, 5,121 KB in 761 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000764478.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000913760.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001333822.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001560672.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001713683.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
-    "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1333822_000119312526479475_index.json",
-    "www.sec.gov_Archives_edgar_data_1333822_000119312526479475_leds-ex99_1.htm"
+    "efts.sec.gov_search-index_from0.json"
   ]
 }
