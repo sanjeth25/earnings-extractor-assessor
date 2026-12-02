@@ -1827,5 +1827,128 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677dex991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/0001193125-26-482130-index.htm",
     "saved_at": "2026-12-02T06:08:39+08:00"
+  },
+  {
+    "cik": "1069878",
+    "company": "TREX CO INC",
+    "accession": "0001193125-26-483137",
+    "release_date": "2026-12-01",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 360,
+        "unit": "USD millions",
+        "quote": "Third quarter net sales increased 26% to approximately $360 million, with growth driven primarily by volume."
+      },
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "Trex expects full-year 2026 net sales of about $1.296 billion to $1.306 billion, up 11% at the midpoint.",
+      "quote": "We now expect full year net sales of approximately $1.296 billion to $1.306 billion, up 11% annually at the midpoint."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says third-quarter net sales rose 26% to about $360 million, mainly on volume.",
+        "quote": "Third quarter net sales increased 26% to approximately $360 million, with growth driven primarily by volume."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CFO says gross margin was 36% and adjusted gross margin of 36.9% was below the prior year.",
+        "quote": "Gross margin was 36%. Adjusted gross margin was 36.9%, down from the levels seen in the prior year."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CFO says extra inbound freight cost of over $4 million, mainly from diesel prices, weighed on the quarter.",
+        "quote": "Incremental inbound freight expense was over $4 million in the quarter, driven primarily by higher diesel prices and was a meaningful contributor to the year-over-year margin pressure."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CFO says the company is raising its full-year outlook.",
+        "quote": "Based on our year-to-date performance and expectations for the fourth quarter, we are raising our full year outlook."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "Management describes record third-quarter sales and a raised outlook, while naming freight and start-up cost pressure on margins."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1069878-0001193125-26-483137.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1069878/000119312526483137/trex-ex99_2.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1069878/000119312526483137/0001193125-26-483137-index.htm",
+    "saved_at": "2026-12-03T06:08:41+08:00"
+  },
+  {
+    "cik": "1069533",
+    "company": "RGC RESOURCES INC",
+    "accession": "0001437749-26-038555",
+    "release_date": "2026-12-01",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 14.95767,
+        "unit": "USD millions",
+        "quote": "Operating revenues | $ | 14,957,670"
+      },
+      "operating_income": {
+        "value": 0.024039,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | 24,039"
+      },
+      "net_income": {
+        "value": -0.474217,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | (474,217"
+      },
+      "diluted_eps": {
+        "value": -0.05,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.05"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The company says 3% annual earnings growth came from a base rate increase, infrastructure investment and record gas deliveries.",
+        "quote": "The 3% earnings growth was driven by a base rate increase and system infrastructure investments, coupled with a second consecutive annual gas delivery record, all of which improved operating margins."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The company says higher depreciation, property tax, inflation and LNG facility costs partly offset the better margins.",
+        "quote": "The improved margins were partially offset by higher depreciation and property tax expense, inflation in operating expenses along with expense attributable to the LNG facility."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says earnings grew modestly in a challenging environment.",
+        "quote": "We were pleased to experience modest earnings growth in a challenging environment."
+      },
+      {
+        "id": "M4",
+        "topic": "profit",
+        "claim": "The company says the fourth quarter is seasonally weaker and the prior-year quarter included a non-cash gain on donated property.",
+        "quote": "The fourth quarter is seasonally weaker, and 2025 results included donated property that provided a non-cash gain."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO welcomes modest growth but names inflation, a winter storm and the loss of a large industrial customer."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1069533-0001437749-26-038555.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/ex_1002162.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/0001437749-26-038555-index.htm",
+    "saved_at": "2026-12-03T06:08:41+08:00"
   }
 ]
