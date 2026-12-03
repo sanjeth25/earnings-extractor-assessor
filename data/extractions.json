@@ -1950,5 +1950,125 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/ex_1002162.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/0001437749-26-038555-index.htm",
     "saved_at": "2026-12-03T06:08:41+08:00"
+  },
+  {
+    "cik": "1177609",
+    "company": "FIVE BELOW, INC",
+    "accession": "0001177609-26-000083",
+    "release_date": "2026-12-02",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1301.579,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 1,301,579"
+      },
+      "operating_income": {
+        "value": 103.961,
+        "unit": "USD millions",
+        "quote": "Operating income | 103,961"
+      },
+      "net_income": {
+        "value": 84.561,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 84,561"
+      },
+      "diluted_eps": {
+        "value": 1.55,
+        "unit": "USD per share",
+        "quote": "Diluted income per common share | $ | 1.55"
+      }
+    },
+    "guidance": {
+      "text": "Five Below expects fourth-quarter fiscal 2026 net sales of $1.91 billion to $1.95 billion.",
+      "quote": "Net sales | $1.91 billion to $1.95 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says third-quarter results beat the company's own expectations for both sales and profit.",
+        "quote": "We are incredibly pleased with our third quarter performance, which exceeded our expectations on both the top and bottom lines."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says the company is raising its fourth-quarter and full-year outlook and expects durable long-term growth.",
+        "quote": "we are raising our fourth quarter and full-year outlook and remain confident in our ability to deliver durable, long-term growth."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO is \"incredibly pleased\", says results beat expectations and raises the outlook, naming no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1177609-0001177609-26-000083.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000083/q32026fivebelowexhibit991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000083/0001177609-26-000083-index.htm",
+    "saved_at": "2026-12-04T06:08:28+08:00"
+  },
+  {
+    "cik": "1638826",
+    "company": "ServiceTitan, Inc.",
+    "accession": "0001638826-26-000122",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 295.982,
+        "unit": "USD millions",
+        "quote": "Total revenue | 295,982"
+      },
+      "operating_income": {
+        "value": -35.079,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (35,079)"
+      },
+      "net_income": {
+        "value": -33.681,
+        "unit": "USD millions",
+        "quote": "Net loss | (33,681)"
+      },
+      "diluted_eps": {
+        "value": -0.35,
+        "unit": "USD per share",
+        "quote": "Net loss per share, basic and diluted | $ | (0.35)"
+      }
+    },
+    "guidance": {
+      "text": "ServiceTitan expects fiscal fourth-quarter 2027 total revenue of $294 million to $296 million.",
+      "quote": "Total revenue | $294 - $296 | $1,152 - $1,154"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the company delivered strong financial performance this quarter.",
+        "quote": "This quarter, we delivered strong financial performance and were proud to host thousands of contractors at Pantheon."
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The President says its AI investments are delivering and Max is ahead of expectations, with about 500 enrolled locations.",
+        "quote": "Max is ahead of our expectations; we exited the quarter with ~500 enrolled locations"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The President expects to end the fiscal year with nearly 800 enrolled Max locations.",
+        "quote": "now expect to exit the fiscal year with nearly 800 enrolled Max locations."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and President speak of strong performance, improving velocity and AI ahead of expectations, with no headwind named."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1638826-0001638826-26-000122.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/ttan-20261203xexx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/0001638826-26-000122-index.htm",
+    "saved_at": "2026-12-04T06:08:28+08:00"
   }
 ]
