@@ -2070,5 +2070,131 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/ttan-20261203xexx991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/0001638826-26-000122-index.htm",
     "saved_at": "2026-12-04T06:08:28+08:00"
+  },
+  {
+    "cik": "1642896",
+    "company": "Samsara Inc.",
+    "accession": "0001628280-26-077098",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 541.164,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 541,164"
+      },
+      "operating_income": {
+        "value": 45.183,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 45,183"
+      },
+      "net_income": {
+        "value": 53.81,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 53,810"
+      },
+      "diluted_eps": {
+        "value": 0.09,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per share, diluted | $ | 0.09"
+      }
+    },
+    "guidance": {
+      "text": "Samsara expects fourth-quarter fiscal 2027 total revenue of $547 million to $549 million, and $2.075 billion to $2.077 billion for the full year.",
+      "quote": "Total revenue | $547 million – $549 million | $2.075 billion – $2.077 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says ARR has reached $2.3 billion and a record 24 customers with more than $1 million in ARR were added.",
+        "quote": "We’re at $2.3 billion in ARR, added a record 24 customers with more than $1 million in ARR, and grew Agent Studio usage 13x quarter over quarter."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says customers are turning to Samsara to run their operations on one platform and automate workflows with AI agents.",
+        "quote": "Our customers keep the global economy running, and they’re turning to Samsara to manage their operations on one platform, understand their data, and now, automate entire workflows with AI agents"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The highlights say GAAP EPS was $0.09, the fifth consecutive quarter of GAAP profitability.",
+        "quote": "GAAP earnings per share of $0.09, representing the fifth consecutive quarter of GAAP profitability"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO links the results to customer demand and record large-customer additions, and mentions no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1642896-0001628280-26-077098.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/samsaraepr-q32027.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/0001628280-26-077098-index.htm",
+    "saved_at": "2026-12-05T06:08:29+08:00"
+  },
+  {
+    "cik": "1528396",
+    "company": "Guidewire Software, Inc.",
+    "accession": "0001528396-26-000080",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 381.369,
+        "unit": "USD millions",
+        "quote": "Total revenue | 381,369"
+      },
+      "operating_income": {
+        "value": 31.695,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 31,695"
+      },
+      "net_income": {
+        "value": 35.234,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 35,234"
+      },
+      "diluted_eps": {
+        "value": 0.42,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.42"
+      }
+    },
+    "guidance": {
+      "text": "Guidewire expects second-quarter fiscal 2027 total revenue between $403 million and $409 million, on a standalone basis.",
+      "quote": "Total revenue between $403 million and $409 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the fiscal year has started well, with ARR ahead of the company's outlook.",
+        "quote": "We’re off to a great start to fiscal year 2027 with ARR ahead of our outlook"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO says ARR, total revenue and operating income came in above the high end of the outlook.",
+        "quote": "First quarter results came in above the high end of our outlook for ARR, total revenue, and operating income"
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The CFO says constant-currency ARR grew 19% year on year, reflecting strong demand and multi-year commitments.",
+        "quote": "ARR growth of 19% year-over-year on a constant currency basis reflects strong demand for our platform and the durability and visibility that come from our customers’ multi-year commitments."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO describe a great start, results above the outlook and strong demand, and mention no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1528396-0001528396-26-000080.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/gwreex991earningsrelease10.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/0001528396-26-000080-index.htm",
+    "saved_at": "2026-12-05T06:08:29+08:00"
   }
 ]
