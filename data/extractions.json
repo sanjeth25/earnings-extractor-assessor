@@ -2196,5 +2196,27 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/gwreex991earningsrelease10.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/0001528396-26-000080-index.htm",
     "saved_at": "2026-12-05T06:08:29+08:00"
+  },
+  {
+    "cik": "710752",
+    "company": "SABINE ROYALTY TRUST",
+    "accession": "0001193125-26-487939",
+    "release_date": "2026-12-04",
+    "period_end": "2026-09-30",
+    "period_label": "monthly distribution, September 2026 oil and August 2026 gas production",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/710752-0001193125-26-487939.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/sbr-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/0001193125-26-487939-index.htm",
+    "saved_at": "2026-12-06T06:08:38+08:00"
   }
 ]
