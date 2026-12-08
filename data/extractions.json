@@ -2218,5 +2218,140 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/sbr-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/0001193125-26-487939-index.htm",
     "saved_at": "2026-12-06T06:08:38+08:00"
+  },
+  {
+    "cik": "794170",
+    "company": "Toll Brothers, Inc.",
+    "accession": "0000794170-26-000118",
+    "release_date": "2026-12-07",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 3633.862,
+        "unit": "USD millions",
+        "quote": "Revenues: Home sales | $ | 3,547,445 | $ | 3,413,999 | $ | 10,567,370 | $ | 10,842,203 Land sales and other | 86,417 | 9,399 | 402,130 | 124,520 3,633,862"
+      },
+      "operating_income": {
+        "value": 463.743,
+        "unit": "USD millions",
+        "quote": "Income from operations | 463,743"
+      },
+      "net_income": {
+        "value": 381.376,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 381,376"
+      },
+      "diluted_eps": {
+        "value": 4.11,
+        "unit": "USD per share",
+        "quote": "Diluted earnings | $ | 4.11"
+      }
+    },
+    "guidance": {
+      "text": "For the first quarter of fiscal 2027 the company expects 1,600 to 1,700 deliveries, and 8,500 to 9,500 for the full fiscal year.",
+      "quote": "Deliveries | 1,600 -1,700 units | 8,500 - 9,500 units"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the company delivered 3,432 homes in the quarter, with $3.5 billion of home sales revenues and earnings of $4.11 per diluted share.",
+        "quote": "In the fourth quarter, we delivered 3,432 homes at an average price of approximately $1,034,000, generating $3.5 billion of home sales revenues, an adjusted gross margin of 25.3% and earnings of $4.11 per diluted share."
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says buyer demand slowed meaningfully in the quarter as mortgage rates rose quickly.",
+        "quote": "During the fourth quarter, we experienced a meaningful slowdown in buyer demand as mortgage rates rapidly increased"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the land portfolio supports planned community count growth of 8% to 10% in fiscal 2027.",
+        "quote": "supports our planned 8% to 10% community count growth in fiscal 2027"
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says the balance sheet remains very strong.",
+        "quote": "Our balance sheet remains very strong."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls the year's results solid and the balance sheet very strong, but describes a meaningful slowdown in buyer demand in the quarter."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/794170-0000794170-26-000118.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
+    "saved_at": "2026-12-09T06:07:39+08:00"
+  },
+  {
+    "cik": "751365",
+    "company": "VIRCO MFG CORPORATION",
+    "accession": "0001628280-26-077670",
+    "release_date": "2026-12-07",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 46.74,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 46,740"
+      },
+      "operating_income": {
+        "value": -4.627,
+        "unit": "USD millions",
+        "quote": "Operating (loss) income | (4,627)"
+      },
+      "net_income": {
+        "value": -3.181,
+        "unit": "USD millions",
+        "quote": "Net (loss) income | $ | (3,181)"
+      },
+      "diluted_eps": {
+        "value": -0.2,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.20)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "costs",
+        "claim": "Management says gross profit fell because of lower revenue and higher costs for raw materials such as steel and plastic resin.",
+        "quote": "Gross profit for the quarter declined to $15.5 million, compared to $18.1 million in the prior year, due to a combination of lower revenue and higher input costs for a number of raw materials including steel, plastic resin, and small imported components."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Management calls the 3% fall in shipments plus backlog disappointing but consistent with demand stabilising.",
+        "quote": "This 3% decline, while disappointing to Management, is consistent with the trend of stabilization of demand."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management says share gains are possible as the market recovery continues.",
+        "quote": "As the market recovery continues, share gains are possible."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO describes domestic demand for school furniture as very stable, if marginally lower, and says the company is managed for the long term.",
+        "quote": "Given the new geopolitical realities, and the very stable (if marginally lower) domestic demand for safe, reliable school furniture and equipment, we continue to manage our business for the long term."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management sees demand stabilising and possible share gains, but calls the backlog decline disappointing and cites higher input costs."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/751365-0001628280-26-077670.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/exhibit991q310312026pressr.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/0001628280-26-077670-index.htm",
+    "saved_at": "2026-12-09T06:07:39+08:00"
   }
 ]
