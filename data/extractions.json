@@ -2353,5 +2353,134 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/exhibit991q310312026pressr.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/0001628280-26-077670-index.htm",
     "saved_at": "2026-12-09T06:07:39+08:00"
+  },
+  {
+    "cik": "1676238",
+    "company": "Braze, Inc.",
+    "accession": "0001676238-26-000047",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 236.726,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 236,726"
+      },
+      "operating_income": {
+        "value": -28.6,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (28,600)"
+      },
+      "net_income": {
+        "value": -27.262,
+        "unit": "USD millions",
+        "quote": "Net loss attributable to Braze, Inc. | $ | (27,262)"
+      },
+      "diluted_eps": {
+        "value": -0.24,
+        "unit": "USD per share",
+        "quote": "Net loss per share attributable to Braze, Inc. common stockholders, basic and diluted | $ | (0.24)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Revenue grew 24.0% year on year, driven mainly by new customers, upsells and renewals.",
+        "quote": "Revenue was $236.7 million compared to $190.8 million in the third quarter of the fiscal year ended January 31, 2026, up 24.0% year-over-year, driven primarily by new customers, upsells and renewals."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The GAAP operating loss narrowed, and stock-based compensation was a primary contributor to it.",
+        "quote": "GAAP operating loss was $28.6 million compared to an operating loss of $37.5 million in the third quarter of the fiscal year ended January 31, 2026. A primary contributor to the operating loss in the quarter included $35.6 million of stock-based compensation expense."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "GAAP gross margin fell to 65.6% from 67.2% a year earlier.",
+        "quote": "GAAP gross margin was 65.6% compared to 67.2% in the third quarter of the fiscal year ended January 31, 2026."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release has no CEO or CFO quote; its highlights pair 24.0% revenue growth with a lower gross margin and a continuing GAAP operating loss."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1676238-0001676238-26-000047.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1676238/000167623826000047/a20261031-brazeincxq327ear.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1676238/000167623826000047/0001676238-26-000047-index.htm",
+    "saved_at": "2026-12-10T06:07:40+08:00"
+  },
+  {
+    "cik": "1397187",
+    "company": "lululemon athletica inc.",
+    "accession": "0001397187-26-000149",
+    "release_date": "2026-12-08",
+    "period_end": "2026-11-01",
+    "period_label": "quarter ended 1 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 2343.394,
+        "unit": "USD millions",
+        "quote": "Net revenue | $ | 2,343,394"
+      },
+      "operating_income": {
+        "value": 266.183,
+        "unit": "USD millions",
+        "quote": "Income from operations | 266,183"
+      },
+      "net_income": {
+        "value": 191.45,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 191,450"
+      },
+      "diluted_eps": {
+        "value": 1.74,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 1.74"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of 2026, the company expects net revenue of $3.030 billion to $3.130 billion, a decline of 14% to 17%.",
+      "quote": "For the fourth quarter of 2026, the Company expects net revenue to be in the range of $3.030 billion to $3.130 billion, representing a decline of 14% to 17%."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says third-quarter revenue and EPS were ahead of the company's expectations, but the business's trajectory needs significant work.",
+        "quote": "In the third quarter, we delivered revenue and EPS results ahead of our expectations but recognize we have significant work in front of us to improve the trajectory of our business."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CFO says the full-year outlook was updated for softer sales during the Cyber Five period, with disciplined cost management.",
+        "quote": "We are updating our full-year outlook to reflect softer sales trends during the Cyber Five period and maintaining a disciplined approach to cost management."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the new leadership team is acting with urgency to make lululemon stronger and more competitive.",
+        "quote": "We are moving with urgency to build a stronger, more competitive lululemon and we are clear on our priorities for the path ahead."
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The company plans to exit footwear, with fourth-quarter charges of about $30 million to $35 million.",
+        "quote": "It is expected that this will result in certain inventory provisions, asset impairments, and employee severance costs in the fourth quarter of 2026 totaling approximately $30 million to $35 million."
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CFO speaks of significant work to improve the business's trajectory and softer Cyber Five sales, though the CEO is confident in the new priorities."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1397187-0001397187-26-000149.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/0001397187-26-000149-index.htm",
+    "saved_at": "2026-12-10T06:07:40+08:00"
   }
 ]
