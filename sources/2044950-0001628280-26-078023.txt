@@ -1,0 +1,88 @@
+Company: Bambusa Therapeutics, Inc. (CIK 2044950)
+Accession: 0001628280-26-078023
+Results released: 2026-12-09
+Press release: https://www.sec.gov/Archives/edgar/data/2044950/000162828026078023/ex991-bambusaxq32026quarte.htm
+Filing: https://www.sec.gov/Archives/edgar/data/2044950/000162828026078023/0001628280-26-078023-index.htm
+Saved: 2026-12-11T06:08:14+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ex991-bambusaxq32026quarte.htm EX-99.1
+Exhibit 99.1
+Bambusa Therapeutics Reports Third Quarter 2026 Financial Results and Business Updates
+Shared preliminary BBT001 proof-of-concept results at ISAD 2026 as part of comprehensive presentation linking clinical findings with pharmacokinetic and biomarker data
+Initiated subcutaneous dosing in atopic dermatitis patients as part of BBT001 global Phase 1 program
+Rapidly moving toward start-up of BBT001-DUO-AD, the Phase 2b study of BBT001 in atopic dermatitis
+Company on track to deliver multiple proof-of-concept data readouts for BBT001 and BBT002 in the first half of 2027
+Completed upsized $188 million initial public offering, extending expected cash runway into late 2028
+Boston, Mass., December 9, 2026 – Bambusa Therapeutics, Inc. (Nasdaq: BBTX) (“Bambusa Therapeutics” or “Bambusa”) today reported financial results for the third quarter ended September 30, 2026, and provided business updates.
+“Bambusa is entering a catalyst-rich period, with multiple data readouts expected across our product pipeline over the coming year,” said Shanshan Xu, M.D., Ph.D., Founder and Chief Executive Officer of Bambusa Therapeutics. “We have made significant progress advancing BBT001 and BBT002 through multiple Phase 1 clinical studies and have shared exciting proof-of-concept data for BBT001 in atopic dermatitis. Armed with the funding from our recently completed upsized IPO, we believe we are well positioned to continue to progress the pipeline and are excited to deliver several important milestones in 2027.”
+Recent Business Highlights
+Initial public offering. In November 2026, Bambusa closed its upsized initial public offering (“IPO”), raising gross proceeds of approximately $169 million before deducting underwriting discounts and commissions and other offering expenses and in December 2026, Bambusa raised an additional approximately $19 million in gross proceeds, pursuant to the underwriters’ option to purchase additional shares in the IPO. Bambusa’s common stock began trading on the Nasdaq Global Select Market on October 30, 2026 under the ticker symbol “BBTX.”
+Presented strong preliminary proof-of-concept (“PoC”) data for BBT001 in atopic dermatitis (“AD”). Eric Simpson, M.D., M.C.R., Professor of Dermatology and Director of Clinical Research at Oregon Health & Science University and a member of Bambusa’s Scientific Advisory Board, presented detailed PoC data from a double-blind cohort of biologic-naïve patients with atopic dermatitis receiving either BBT001 or placebo at the 16th Georg RAJKA International Symposium on Atopic Dermatitis (“ISAD”) in October 2026. Highlights from the presentation included:
+•Highly statistically significant and clinically meaningful improvement in Eczema Area and Severity Index (“EASI”) beginning at Week 1, with responses deepening through Week 6 and sustained throughout Week 12 in patients receiving BBT001;
+•Rapid and sustained itch relief as early as Day 1, along with robust and durable suppression of Type 2 inflammatory biomarkers in patients receiving BBT001;
+•BBT001 was observed to be well tolerated, with no reported cases of conjunctivitis; and
+•BBT001 demonstrated an extended half-life in patients with AD, supporting the potential for maintenance dosing as infrequently as every three months.
+Initiated subcutaneous dosing of BBT001 in atopic dermatitis patients. In October 2026, Bambusa announced it began subcutaneous (“SC”) dosing of BBT001 in a cohort of patients with atopic dermatitis. The SC cohort is part of Bambusa’s global Phase 1 BBT001-001 study and is evaluating 12 weeks of treatment with SC BBT001 in biologic-naïve patients with moderate-to-severe AD. The cohort is currently enrolling up to 45 patients across the United States, Australia, Europe, and New Zealand, with patients receiving five doses of BBT001 at either 360 mg or 720 mg, or placebo, administered subcutaneously.
+Chief Financial Officer appointment. The company expanded its management team by appointing Jonathan Lieber as Chief Financial Officer in September 2026.
+Anticipated Milestones
+Bambusa remains on track to achieve its previously disclosed upcoming development milestones.
+BBT001: long-acting bispecific targeting IL-4Rα and IL-31
+•Initiate Phase 2b AD study (BBT001-DUO-AD) start-up activities by the end of 2026
+•Report 12-week PoC bio-naïve AD data in the first half of 2027
+•Report 12-week PoC bio-experienced AD data in the first half of 2027
+•Report 14-week PoC chronic spontaneous urticaria (“CSU”) data in the first half of 2027
+BBT002: long-acting bispecific targeting IL-4Rα and IL-5
+•Report 4-week PoC chronic obstructive pulmonary disease (“COPD”) data in the first half of 2027
+•Report 12-week PoC chronic rhinosinusitis with nasal polyps (“CRSwNP”) data in the first half of 2027
+BBT003: long-acting bispecific targeting TL1A and IL-23p19
+•Initiate Phase 1 study by the end of 2026
+Third Quarter 2026 Financial Results
+Cash position: Cash, cash equivalents, and marketable securities were $57.2 million as of September 30, 2026, compared with $90.6 million as of December 31, 2025. Bambusa expects its cash, cash equivalents and marketable securities as of September 30, 2026, together with the net proceeds from the IPO, to fund its currently planned operations into late 2028.
+Research and development expenses were $12.6 million for the third quarter of 2026, compared with $11.3 million for the same period in 2025. The increase was primarily due to an increase in costs associated with BBT003 along with increased personnel costs, which were partially offset by a decrease in costs related to BBT001 and BBT002.
+General and administrative expenses were $2.8 million for the third quarter of 2026, compared with $1.2 million for the same period in 2025. The increase was primarily due to an increase in professional fees, personnel costs, and other costs to support Bambusa’s transition to a publicly traded company.
+Net loss was $14.6 million, or $1.47 per share, for the third quarter of 2026, compared with a net loss of $11.4 million, or $1.70 per share, for the same period in 2025.
+All share and per-share amounts for all periods presented have been retroactively adjusted to give effect to the 1.54485-for-1 stock split of Bambusa’s common stock effected on October 23, 2026.
+About Bambusa Therapeutics
+Bambusa Therapeutics is a clinical-stage biopharmaceutical company developing next-generation, long-acting precision bispecific antibodies designed to redefine standards of care in immunology and inflammation and fundamentally improve patient quality of life. The company combines third-party, advanced antibody engineering and clinically and commercially validated biologic pathways into a single molecule formulated for high-concentration subcutaneous delivery to improve durability, convenience, and clinical differentiation beyond the current capabilities of existing monotherapies. Its pipeline includes BBT001, a bispecific antibody targeting IL-4Rα and IL-31, in clinical development for atopic dermatitis and other inflammatory skin diseases; BBT002, a bispecific antibody targeting IL-4Rα and IL-5, in clinical development for Type 2 inflammatory disorders; and preclinical programs BBT003 and BBT004 focused on gastroenterology and autoantibody-driven autoimmune diseases, respectively. For more information, visit www.bambusatx.com and follow Bambusa on LinkedIn (@bambusatherapeutics).
+Forward-Looking Statements
+This press release contains “forward-looking statements” within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. All statements other than statements of historical or current fact included in this press release are forward-looking statements, including, but not limited to, statements regarding Bambusa’s development plans, including expected data readouts and
+timing of start-up activities and development milestones, the potential advantages of Bambusa’s product candidates, and Bambusa’s cash runway. In some cases, you can identify forward-looking statements because they contain words such as “may,” “expect,” “plan,” “anticipate,” “intend,” “estimate,” or “predict” or the negative of these words or other similar terms or expressions that concern Bambusa’s expectations, plans or intentions. Forward-looking statements are subject to known and unknown risks, uncertainties, assumptions, and other factors. Some of these risks are described in greater detail in the risk factors section of the company’s Quarterly Report on Form 10-Q for the three and nine-month period ended September 30, 2026 expected to be filed with the Securities and Exchange Commission (“SEC”) on or about December 9, 2026 and in similar disclosures set forth in the other documents that Bambusa has filed and may file from time to time with the SEC. It is not possible for Bambusa’s management to predict all risks, nor can the company assess the impact of all factors on its business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements that the company may make. These factors may cause actual results, performance, or achievements to differ materially and adversely from those anticipated or implied by the forward-looking statements. These forward-looking statements are made as of the date of this press release, and Bambusa undertakes no obligation to update any forward-looking statements, whether as a result of new information, future events or otherwise, except as required by law. These forward-looking statements should not be relied upon as representing the company’s views as of any date subsequent to the date of this press release.
+Investor and Media Relations
+Bambusa Therapeutics, Inc.
+Jon Lieber
+investors@bambusatx.com
+Financial Tables
+BAMBUSA THERAPEUTICS, INC.
+SELECTED CONDENSED CONSOLIDATED FINANCIAL INFORMATION
+Condensed Consolidated Statements of Operations and Comprehensive Loss
+(Unaudited)
+Three Months Ended September 30, | Nine Months Ended September 30,
+(In thousands, except share and per share amounts) | 2026 | 2025 | 2026 | 2025
+Operating expenses:
+Research and development | $ | 12,647 | $ | 11,301 | $ | 33,286 | $ | 23,192
+General and administrative | 2,793 | 1,233 | 6,239 | 4,790
+Total operating expenses | 15,440 | 12,534 | 39,525 | 27,982
+Loss from operations | (15,440) | (12,534) | (39,525) | (27,982)
+Other income (expense):
+Interest income | 550 | 606 | 1,863 | 1,339
+Research and development incentive | 461 | 1,155 | 1,973 | 2,391
+Change in fair value of preferred stock tranche right obligation | — | — | — | (454)
+Other (expense) income, net | (5) | 154 | 65 | 192
+Total other income, net | 1,006 | 1,915 | 3,901 | 3,468
+Loss before income taxes | (14,434) | (10,619) | (35,624) | (24,514)
+Income tax provision | 203 | 758 | 1,370 | 1,608
+Net loss | $ | (14,637) | $ | (11,377) | $ | (36,994) | $ | (26,122)
+Net loss per share attributable to common stockholders, basic and diluted | $ | (1.47) | $ | (1.70) | $ | (4.05) | $ | (4.02)
+Weighted-average common shares outstanding, basic and diluted(1) | 9,949,940 | 6,677,668 | 9,139,571 | 6,063,606
+Condensed Consolidated Balance Sheets
+(Unaudited)
+As of
+(in thousands) | September 30, 2026 | December 31, 2025
+Cash and cash equivalents and marketable securities(2) | $ | 57,197 | $ | 90,627
+Total assets | 64,989 | 95,713
+Total liabilities | 13,859 | 9,648
+Convertible preferred stock | 136,231 | 135,235
+Total liabilities, convertible preferred stock, and stockholders’ deficit | 64,989 | 95,713
+(1)All share and per-share amounts for all periods presented have been retroactively adjusted to give effect to the 1.54485-for-1 stock split of Bambusa’s common stock effected on October 23, 2026.
+(2)Excludes estimated net proceeds of $170 million from Bambusa’s initial public offering in the fourth quarter of 2026.

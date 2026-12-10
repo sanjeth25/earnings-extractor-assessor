@@ -2482,5 +2482,120 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/0001397187-26-000149-index.htm",
     "saved_at": "2026-12-10T06:07:40+08:00"
+  },
+  {
+    "cik": "2044950",
+    "company": "Bambusa Therapeutics, Inc.",
+    "accession": "0001628280-26-078023",
+    "release_date": "2026-12-09",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": {
+        "value": -15.44,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (15,440)"
+      },
+      "net_income": {
+        "value": -14.637,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (14,637)"
+      },
+      "diluted_eps": {
+        "value": -1.47,
+        "unit": "USD per share",
+        "quote": "Net loss per share attributable to common stockholders, basic and diluted | $ | (1.47)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO expects multiple data readouts across the pipeline over the coming year.",
+        "quote": "Bambusa is entering a catalyst-rich period, with multiple data readouts expected across our product pipeline over the coming year"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says the IPO funding leaves the company well positioned to keep advancing the pipeline.",
+        "quote": "Armed with the funding from our recently completed upsized IPO, we believe we are well positioned to continue to progress the pipeline and are excited to deliver several important milestones in 2027."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Research and development expenses rose to $12.6 million from $11.3 million a year earlier.",
+        "quote": "Research and development expenses were $12.6 million for the third quarter of 2026, compared with $11.3 million for the same period in 2025."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of a catalyst-rich period, exciting data and being well positioned after the IPO."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/2044950-0001628280-26-078023.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026078023/ex991-bambusaxq32026quarte.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026078023/0001628280-26-078023-index.htm",
+    "saved_at": "2026-12-11T06:08:14+08:00"
+  },
+  {
+    "cik": "16732",
+    "company": "CAMPBELL'S Co",
+    "accession": "0000016732-26-000040",
+    "release_date": "2026-12-09",
+    "period_end": "2026-11-01",
+    "period_label": "quarter ended 1 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 2643,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 2,643"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 99,
+        "unit": "USD millions",
+        "quote": "Net earnings attributable to The Campbell's Company | $ | 99"
+      },
+      "diluted_eps": {
+        "value": 0.3,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | .30"
+      }
+    },
+    "guidance": {
+      "text": "Campbell's reaffirms its fiscal 2027 outlook, with net sales expected to change by (4)% to (2)% against fiscal 2026 net sales of $9,744 million.",
+      "quote": "Net Sales | $9,744 | (4)% to (2)%"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO says first-quarter results slightly beat expectations and the full-year outlook is reaffirmed.",
+        "quote": "Our first quarter results slightly exceeded our expectations, and we are reaffirming our full-year outlook"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO is confident the company's decisions will improve sales, rebuild margins and strengthen the balance sheet.",
+        "quote": "I am confident that we are making the right decisions to improve our top line, rebuild our margins, and strengthen our balance sheet"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The company says it realised about $30 million of cost savings in the quarter.",
+        "quote": "Cost savings of approximately $30 million were realized in the quarter under the company's enterprise-wide savings program targeting $500 million by fiscal 2030."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO notes results ahead of expectations but also a dynamic, inflationary backdrop and that much work remains."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/16732-0000016732-26-000040.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/0000016732-26-000040-index.htm",
+    "saved_at": "2026-12-11T06:08:14+08:00"
   }
 ]
