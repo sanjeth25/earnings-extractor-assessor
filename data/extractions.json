@@ -2597,5 +2597,124 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/0000016732-26-000040-index.htm",
     "saved_at": "2026-12-11T06:08:14+08:00"
+  },
+  {
+    "cik": "909832",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "accession": "0000909832-26-000181",
+    "release_date": "2026-12-10",
+    "period_end": "2026-11-22",
+    "period_label": "quarter ended 22 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 75767,
+        "unit": "USD millions",
+        "quote": "Total revenue | 75,767"
+      },
+      "operating_income": {
+        "value": 2920,
+        "unit": "USD millions",
+        "quote": "Operating income | 2,920"
+      },
+      "net_income": {
+        "value": 2514,
+        "unit": "USD millions",
+        "quote": "NET INCOME | $ | 2,514"
+      },
+      "diluted_eps": {
+        "value": 5.66,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 5.66"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Net sales for the first quarter rose 12.7 percent from last year.",
+        "quote": "Net sales for the first quarter increased 12.7 percent, to $74.36 billion from $65.98 billion last year."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Net income and diluted EPS rose from last year, helped by tax benefits and IEEPA tariff refunds.",
+        "quote": "Net income for the quarter was $2,514 million, $5.66 per diluted share, compared to $2,001 million, $4.50 per diluted share, last year."
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "Total company comparable sales rose 11.0 percent in the 12 weeks.",
+        "quote": "Total Company | 11.0%"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release states the results plainly, with no quoted words from the CEO or CFO and no outlook, and notes one-off tax benefits and tariff refunds."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/909832-0000909832-26-000181.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/0000909832-26-000181-index.htm",
+    "saved_at": "2026-12-12T06:08:29+08:00"
+  },
+  {
+    "cik": "2124080",
+    "company": "Aspen Neuroscience, Inc.",
+    "accession": "0002124080-26-000003",
+    "release_date": "2026-12-10",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": {
+        "value": -24.73,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (24,730)"
+      },
+      "net_income": {
+        "value": -24.246,
+        "unit": "USD millions",
+        "quote": "Net loss | $ (24,246)"
+      },
+      "diluted_eps": {
+        "value": -18.5,
+        "unit": "USD per share",
+        "quote": "Net loss per common share, basic and diluted | $ (18.50)"
+      }
+    },
+    "guidance": {
+      "text": "Aspen expects its cash, marketable securities and net IPO proceeds to fund operations into the second half of 2028.",
+      "quote": "Aspen expects its existing cash, cash equivalents, and marketable securities, together with net IPO proceeds, to fund operations into the second half of 2028."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO says the quarter was a period of important progress towards Phase 3 and the move to a public company.",
+        "quote": "The third quarter marked an important period of progress for Aspen as we continued advancing sasineprocel toward Phase 3 development and prepared for our transition to a publicly traded company"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "Research and development expenses roughly doubled from a year earlier, on development and personnel costs.",
+        "quote": "Research and development expenses were $18.4 million for the three months ended September 30, 2026, compared to $9.7 million for the same period in 2025, primarily driven by increased development costs and higher personnel costs."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The company expects first patient dosing in its Phase 3 trial in the second half of 2027.",
+        "quote": "The Company currently expects initial patient dosing in the second half of 2027."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of important progress and says Aspen is well-positioned to execute on its next stage of growth."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/2124080-0002124080-26-000003.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/na-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/0002124080-26-000003-index.htm",
+    "saved_at": "2026-12-12T06:08:29+08:00"
   }
 ]
