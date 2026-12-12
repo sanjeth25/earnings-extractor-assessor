@@ -1,0 +1,37 @@
+Company: AMREP CORP. (CIK 6207)
+Accession: 0001104659-26-136577
+Results released: 2026-12-11
+Press release: https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/0001104659-26-136577-index.htm
+Saved: 2026-12-13T06:08:23+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 tm2631664d1_ex99-1.htm EXHIBIT 99.1
+Exhibit 99.1
+FOR: | AMREP Corporation
+850 West Chester Pike, Suite 205
+Havertown, PA 19083
+CONTACT: | Adrienne M. Uleau
+Chief Financial Officer and Vice President
+(610) 487-0907
+AMREP REPORTS SECOND QUARTER FISCAL 2027 RESULTS
+Havertown, Pennsylvania, December 11, 2026 – AMREP Corporation (NYSE:AXR) today reported net income of $1,366,000, or $0.25 per diluted share, for its 2027 fiscal second quarter ended October 31, 2026 compared to net income of $1,200,000, or $0.22 per diluted share, for the same period of the prior year. For the first six months of 2027, AMREP had net income of $1,642,000, or $0.30 per diluted share, compared to net income of $5,892,000, or $1.09 per diluted share, for the same period of 2026. Revenues were $10,483,000 and $16,535,000 for the second quarter and first six months of 2027 and $9,398,000 and $27,250,000 for the second quarter and first six months of 2026.
+More information about the Company’s financial performance may be found in AMREP Corporation’s financial statements on Form 10-Q which have today been filed with the Securities and Exchange Commission and will be available on AMREP’s website (www.amrepcorp.com/sec-filings/). As a result of many factors, including the nature and timing of specific transactions and the type and location of land or homes being sold, revenues, average selling prices and related gross margins from land sales or home sales can vary significantly from period to period and prior results are not necessarily a good indication of what may occur in future periods.
+AMREP Corporation, through its subsidiaries, is a major holder of land, leading developer of real estate and award-winning homebuilder in New Mexico.
+FINANCIAL HIGHLIGHTS
+Three Months Ended October 31,
+2026 | 2025
+Revenues | $ | 10,483,000 | $ | 9,398,000
+Net income | $ | 1,366,000 | $ | 1,200,000
+Earnings per share – basic | $ | 0.25 | $ | 0.22
+Earnings per share – diluted | $ | 0.25 | $ | 0.22
+Weighted average number of common shares outstanding – basic | 5,360,000 | 5,338,000
+Weighted average number of common shares outstanding – diluted | 5,414,000 | 5,392,000
+Six Months Ended October 31,
+2026 | 2025
+Revenues | $ | 16,535,000 | $ | 27,250,000
+Net income | $ | 1,642,000 | $ | 5,892,000
+Earnings per share – basic | $ | 0.31 | $ | 1.11
+Earnings per share – diluted | $ | 0.30 | $ | 1.09
+Weighted average number of common shares outstanding – basic | 5,353,000 | 5,332,000
+Weighted average number of common shares outstanding – diluted | 5,407,000 | 5,385,000

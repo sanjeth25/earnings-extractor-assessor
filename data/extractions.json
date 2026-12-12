@@ -2716,5 +2716,98 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/na-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/0002124080-26-000003-index.htm",
     "saved_at": "2026-12-12T06:08:29+08:00"
+  },
+  {
+    "cik": "69891",
+    "company": "NATIONAL BEVERAGE CORP",
+    "accession": "0001437749-26-039529",
+    "release_date": "2026-12-11",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 310.879,
+        "unit": "USD millions",
+        "quote": "Net Sales | $ | 310,879"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 33.585,
+        "unit": "USD millions",
+        "quote": "Net Income | $ | 33,585"
+      },
+      "diluted_eps": {
+        "value": 0.36,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | .36"
+      }
+    },
+    "guidance": {
+      "text": "The company expects lower aluminium prices and price adjustments to support better margins in the coming quarters.",
+      "quote": "Recent aluminum futures price declines, coupled with ongoing selling price adjustments, provide a framework for improved margins in the coming quarters."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Net sales rose on volume growth in Power+ brands and branded soft drinks, and on higher average selling prices.",
+        "quote": "Our second quarter net sales benefited from volume growth in both Power+ brands and branded carbonated soft drinks, complemented by continued increases in average selling prices"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Higher packaging costs, mainly aluminium, cut gross margin by more than 760 basis points.",
+        "quote": "Higher packaging costs, primarily aluminum, negatively impacted gross margin by more than 760 basis points."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Lower aluminium futures and price adjustments are expected to support better margins in the coming quarters.",
+        "quote": "Recent aluminum futures price declines, coupled with ongoing selling price adjustments, provide a framework for improved margins in the coming quarters."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The spokesperson welcomes sales growth but says packaging, freight and tariff costs hurt gross profit, before expecting better margins."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/69891-0001437749-26-039529.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/ex_1057171.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/0001437749-26-039529-index.htm",
+    "saved_at": "2026-12-13T06:08:23+08:00"
+  },
+  {
+    "cik": "6207",
+    "company": "AMREP CORP.",
+    "accession": "0001104659-26-136577",
+    "release_date": "2026-12-11",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 10.483,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 10,483,000"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 1.366,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 1,366,000"
+      },
+      "diluted_eps": {
+        "value": 0.25,
+        "unit": "USD per share",
+        "quote": "Earnings per share – diluted | $ | 0.25"
+      }
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/6207-0001104659-26-136577.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/0001104659-26-136577-index.htm",
+    "saved_at": "2026-12-13T06:08:23+08:00"
   }
 ]
