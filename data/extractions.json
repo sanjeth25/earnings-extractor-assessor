@@ -2809,5 +2809,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/0001104659-26-136577-index.htm",
     "saved_at": "2026-12-13T06:08:23+08:00"
+  },
+  {
+    "cik": "1667313",
+    "company": "Zedge, Inc.",
+    "accession": "0001213900-26-129094",
+    "release_date": "2026-12-14",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 7.728,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 7,728"
+      },
+      "operating_income": {
+        "value": -0.261,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | (261"
+      },
+      "net_income": {
+        "value": -0.252,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | (252"
+      },
+      "diluted_eps": {
+        "value": -0.02,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.02"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The COO says subscription revenue, active subscriptions and ARPMAU all grew despite pressure on monthly active users.",
+        "quote": "with subscription revenue increasing 16%, active subscriptions growing 31% and ARPMAU increasing 22% despite ongoing pressure on MAU"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The COO says profit and cash flow were hit by higher user acquisition spending, a headcount reclassification, DataSeeds investment and one-off costs.",
+        "quote": "First-quarter profitability and cash flows were impacted by higher spending across paid user acquisition (“PUA”), a reclassification of certain headcount to R&D that was previously capitalized, investments in DataSeeds and certain discrete costs that are not expected to repeat."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects DataSeeds revenue to stay uneven between quarters until the business reaches greater scale.",
+        "quote": "While DataSeeds revenue is likely to remain uneven from quarter to quarter until we achieve greater scale, we are encouraged by growing customer interest and the opportunities we are seeing."
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "The COO says the company is moderating paid user acquisition spending and focusing it where returns are attractive.",
+        "quote": "Looking forward, we are moderating PUA spending by concentrating our investment in areas generating attractive returns, while evaluating additional user acquisition opportunities."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management points to subscription and DataSeeds growth but says profit was hit by higher spending and that DataSeeds revenue will stay uneven."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1667313-0001213900-26-129094.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026129094/ea031500801ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026129094/0001213900-26-129094-index.htm",
+    "saved_at": "2026-12-16T06:08:28+08:00"
+  },
+  {
+    "cik": "1713863",
+    "company": "Rafael Holdings, Inc.",
+    "accession": "0001213900-26-129319",
+    "release_date": "2026-12-14",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 0.202,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 202"
+      },
+      "operating_income": {
+        "value": -10.04,
+        "unit": "USD millions",
+        "quote": "Operating Loss | (10,040"
+      },
+      "net_income": {
+        "value": -10.068,
+        "unit": "USD millions",
+        "quote": "Net loss attributable to Rafael Holdings, Inc. | $ | (10,068"
+      },
+      "diluted_eps": {
+        "value": -0.2,
+        "unit": "USD per share",
+        "quote": "Basic and diluted | $ | (0.20"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The company says the wider net loss came mainly from lower interest income, no other income and more income going to noncontrolling interests.",
+        "quote": "The year over year increase in net loss is primarily attributable to lower interest income resulting from lower cash balances, the absence of other income recorded in the year ago period, and higher net income attributable to noncontrolling interests"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The company says general and administrative expenses fell slightly from a year earlier.",
+        "quote": "General and administrative expenses were $2.7 million for the three months ended October 31, 2026, compared to $2.8 million in the year ago period."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The company says research and development expenses were flat year on year.",
+        "quote": "Research and development expenses were $7.5 million for each of the three months ended October 31, 2026 and 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The company says its subsidiary Cyclo submitted a New Drug Application to the FDA for remibetadex.",
+        "quote": "submitted a New Drug Application (NDA) to the U.S. Food and Drug Administration (FDA) seeking approval of remibetadex"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release reports a wider loss, a missed primary endpoint and an NYSE notice plainly, alongside the NDA submission and favourable secondary trial findings."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1713863-0001213900-26-129319.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/ea031536101ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/0001213900-26-129319-index.htm",
+    "saved_at": "2026-12-16T06:08:28+08:00"
   }
 ]

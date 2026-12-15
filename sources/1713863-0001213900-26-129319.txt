@@ -1,0 +1,104 @@
+Company: Rafael Holdings, Inc. (CIK 1713863)
+Accession: 0001213900-26-129319
+Results released: 2026-12-14
+Press release: https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/ea031536101ex99-1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/0001213900-26-129319-index.htm
+Saved: 2026-12-16T06:08:28+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ea031536101ex99-1.htm PRESS RELEASE, DATED DECEMBER 14, 2026, REPORTING THE RESULTS OF OPERATIONS FOR THE FISCAL QUARTER ENDED OCTOBER 31, 2026 AND ANNOUNCING RECEIPT OF NYSE NOTICE OF NONCOMPLIANCE
+Exhibit 99.1
+Rafael Holdings Reports First Quarter Fiscal 2027 Financial Results and Provides Corporate Update
+NEWARK, NJ – December 14, 2026 (GLOBE NEWSWIRE) - Rafael Holdings, Inc. (NYSE: RFL) today reported its financial results for the first quarter of fiscal 2027 ended October 31, 2026.
+Recent Corporate Highlights
+● | On September 30, 2026, the Company reported top-line results from the global, double-blind, placebo-controlled Phase 3 TransportNPC™ study of remibetadex (Trappsol® Cyclo™), an investigational therapy, in patients with Niemann-Pick Disease Type C (NPC). Although the study did not achieve statistical significance on its primary endpoint, remibetadex showed a directionally favorable 64% relative slowing of disease progression compared with placebo (p=0.19) across all patients enrolled and, in a prespecified analysis of patients receiving background miglustat and/or leucine therapy (approximately 83% of the study population), remibetadex showed a 71% relative slowing of disease progression (p=0.046). In an overall survival analysis, remibetadex was associated with an 85% reduction in the risk of mortality in patients with infantile-onset NPC compared with matched registry controls (p=0.044).
+● | On October 28, 2026, Cyclo Therapeutics, LLC (“Cyclo”), the Company’s wholly-owned subsidiary, submitted a New Drug Application (NDA) to the U.S. Food and Drug Administration (FDA) seeking approval of remibetadex for the proposed indication of the treatment of the neurovisceral manifestations of NPC in adult and pediatric patients from birth.
+● | Remibetadex has received Orphan Drug, Fast Track and Rare Pediatric Disease designations from the FDA; if approved, remibetadex would be eligible for a Rare Pediatric Disease Priority Review Voucher.
+Rafael Holdings, Inc. First Quarter Fiscal 2027 Financial Results
+As of October 31, 2026, we held cash and cash equivalents of $13.0 million.
+For the three months ended October 31, 2026, we recorded a net loss attributable to Rafael Holdings of $10.1 million, or $0.20 per share, versus a net loss of $9.8 million, or $0.19 per share, in the year ago period. The year over year increase in net loss is primarily attributable to lower interest income resulting from lower cash balances, the absence of other income recorded in the year ago period, and higher net income attributable to noncontrolling interests, partially offset by lower interest expense and lower general and administrative expenses.
+Research and development expenses were $7.5 million for each of the three months ended October 31, 2026 and 2025.
+General and administrative expenses were $2.7 million for the three months ended October 31, 2026, compared to $2.8 million in the year ago period. The year over year decrease primarily relates to lower professional fees, partially offset by higher general and administrative expenses at Cyclo.
+NYSE Continued Listing Standard Notice
+On December 10, 2026, we received notice (the “Notice”) from the New York Stock Exchange (the “NYSE”) that we are not in compliance with Section 802.01C of the NYSE Listed Company Manual because the average closing price of our Class B common stock was less than $1.00 over a consecutive 30 trading-day period. The Notice is a notice of deficiency, not delisting, and does not currently impact the listing and trading of our Class B common stock on the NYSE. We may regain compliance at any time during the six-month cure period following receipt of the Notice if, on the last trading day of any calendar month during the cure period, our Class B common stock has a closing share price of at least $1.00 and an average closing share price of at least $1.00 over the 30 trading-day period ending on such date. We intend to notify the NYSE, within ten business days of our receipt of the Notice, of our intent to cure the deficiency.
+About Rafael Holdings, Inc.
+Rafael Holdings, Inc. is a biotechnology company that develops pharmaceuticals and holds interests in clinical and early-stage companies that develop pharmaceuticals and medical devices. Our lead candidate is remibetadex (Trappsol® Cyclo™), for which we have completed a pivotal Phase 3 study in Niemann-Pick Disease Type C (“NPC”) and, in October 2026, submitted an NDA to the FDA. NPC is a rare, fatal and progressive genetic disorder. We also hold interests in other clinical-stage and early-stage pharmaceutical development companies and an orthopedic-focused medical device company.
+Forward Looking Statements
+This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. All statements contained in this press release that do not relate to matters of historical fact should be considered forward-looking statements, including without limitation statements regarding our expectations surrounding the potential, safety, efficacy, and regulatory and clinical progress of our product candidates; the FDA’s review of our NDA for remibetadex, including whether it will be accepted for filing, granted priority review or approved; our eligibility for and ability to monetize a priority review voucher; our ability to regain compliance with the NYSE’s continued listing standards; plans regarding the further evaluation of clinical data; and the potential of our pipeline. These statements are neither promises nor guarantees, but involve known and unknown risks, uncertainties and other important factors that may cause our actual results, performance or achievements to be materially different from any future results, performance or achievements expressed or implied by the forward-looking statements, including, but not limited to, the risk that the FDA may not accept for filing or approve our NDA, including because the Phase 3 TransportNPC™ study did not meet its primary endpoint in the overall population, our need for additional financing and the substantial doubt about our ability to continue as a going concern, the risk that we may be unable to regain compliance with the NYSE’s continued listing standards and that our Class B common stock could be delisted, and those disclosed under the caption “Risk Factors” in our Annual Report on Form 10-K for the year ended July 31, 2026, our Quarterly Report on Form 10-Q for the quarter ended October 31, 2026, and our other filings with the SEC. These factors could cause actual results to differ materially from those indicated by the forward-looking statements made in this press release. Any such forward-looking statements represent management’s estimates as of the date of this press release. While we may elect to update such forward-looking statements at some point in the future, we disclaim any obligation to do so, even if subsequent events cause our views to change.
+Contact:
+Barbara Ryan
+barbara.ryan@rafaelholdings.com
+(203) 274-2825
+# # #
+2
+RAFAEL HOLDINGS, INC.
+CONSOLIDATED BALANCE SHEETS
+(unaudited, in thousands, except share and per share data)
+October 31, 2026 | July 31, 2026
+(audited)
+ASSETS
+CURRENT ASSETS
+Cash and cash equivalents | $ | 13,023 | $ | 22,074
+Prepaid clinical costs | 2,468 | 1,839
+Accounts receivable, net of allowance for credit losses of $245 at October 31, 2026 and July 31, 2026 | 131 | 444
+Inventory | 383 | 377
+Prepaid expenses and other current assets | 1,210 | 1,083
+Total current assets | 17,215 | 25,817
+Property and equipment, net | 1,484 | 1,503
+Non-current prepaid clinical costs | — | 457
+Convertible notes receivable classified as available-for-sale | 2,170 | 2,044
+Goodwill | 19,939 | 19,939
+Intangible assets, net | 832 | 863
+In-process research and development | 31,575 | 31,575
+Investments | 1,075 | 750
+Other assets | 103 | 107
+TOTAL ASSETS | $ | 74,393 | $ | 83,055
+LIABILITIES AND EQUITY
+CURRENT LIABILITIES
+Accounts payable | $ | 7,733 | $ | 7,014
+Accrued expenses | 3,146 | 2,943
+Convertible notes payable | 608 | 608
+Due to related parties, net | 348 | 355
+Other current liabilities | 66 | 67
+Total current liabilities | 11,901 | 10,987
+Convertible notes payable, noncurrent | 2 | 2
+Deferred income tax liability | 43 | 43
+Other liabilities | 49 | 53
+TOTAL LIABILITIES | 11,995 | 11,085
+COMMITMENTS AND CONTINGENCIES
+EQUITY
+Class A common stock, $0.01 par value; 35,000,000 shares authorized, 787,163 shares issued and outstanding as of October 31, 2026 and July 31, 2026 | 8 | 8
+Class B common stock, $0.01 par value; 200,000,000 shares authorized, 51,383,169 issued and outstanding (excluding treasury shares of 101,487) as of October 31, 2026, and 51,393,279 issued and outstanding (excluding treasury shares of 101,487) as of July 31, 2026 | 514 | 514
+Additional paid-in capital | 323,669 | 323,438
+Accumulated deficit | (271,966 | ) | (261,898 | )
+Treasury stock, at cost; 101,487 Class B shares as of October 31, 2026 and July 31, 2026 | (168 | ) | (168 | )
+Accumulated other comprehensive income related to unrealized income on available-for-sale securities | 670 | 544
+Accumulated other comprehensive income related to foreign currency translation adjustment | 3,854 | 3,871
+Total equity attributable to Rafael Holdings, Inc. | 56,581 | 66,309
+Noncontrolling interests | 5,817 | 5,661
+TOTAL EQUITY | 62,398 | 71,970
+TOTAL LIABILITIES AND EQUITY | $ | 74,393 | $ | 83,055
+3
+RAFAEL HOLDINGS, INC.
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(unaudited, in thousands, except share and per share data)
+Three Months Ended October 31,
+2026 | 2025
+Revenues | $ | 202 | $ | 240
+Cost of product revenue | 14 | 9
+General and administrative | 2,681 | 2,838
+Research and development | 7,497 | 7,484
+Depreciation and amortization | 50 | 50
+Operating Loss | (10,040 | ) | (10,141 | )
+Interest income | 144 | 399
+Interest expense | (5 | ) | (160 | )
+Other income, net | - | 115
+Loss before incomes taxes | (9,901 | ) | (9,787 | )
+Taxes | (11 | ) | (10 | )
+Consolidated net loss | (9,912 | ) | (9,797 | )
+Less: Net income attributable to noncontrolling interests | 156 | 19
+Net loss attributable to Rafael Holdings, Inc. | $ | (10,068 | ) | $ | (9,816 | )
+Loss per share attributable to common stockholders:
+Basic and diluted | $ | (0.20 | ) | $ | (0.19 | )
+Weighted average shares outstanding — basic and diluted | 51,628,797 | 51,184,407
+4
