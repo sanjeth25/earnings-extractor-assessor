@@ -2941,5 +2941,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/ea031536101ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/0001213900-26-129319-index.htm",
     "saved_at": "2026-12-16T06:08:28+08:00"
+  },
+  {
+    "cik": "72331",
+    "company": "NORDSON CORP",
+    "accession": "0000072331-26-000085",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 848.124,
+        "unit": "USD millions",
+        "quote": "Sales | $ | 848,124"
+      },
+      "operating_income": {
+        "value": 241.473,
+        "unit": "USD millions",
+        "quote": "Operating profit | 241,473"
+      },
+      "net_income": {
+        "value": 180.464,
+        "unit": "USD millions",
+        "quote": "Net Income | $ | 180,464"
+      },
+      "diluted_eps": {
+        "value": 3.22,
+        "unit": "USD per share",
+        "quote": "Diluted earnings | $ | 3.22"
+      }
+    },
+    "guidance": {
+      "text": "Nordson expects fiscal 2027 sales of $3,245 million to $3,365 million.",
+      "quote": "we expect to deliver sales in the range of $3,245 to $3,365 million in fiscal 2027"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says each of the three segments set a quarterly sales record and that sales and adjusted earnings were at the high end of guidance.",
+        "quote": "Our team delivered a strong finish to fiscal 2026, with record quarterly sales in each of our three segments and sales and adjusted earnings at the high end of our latest guidance ranges."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says fiscal 2026 brought record sales while EBITDA margins stayed best-in-class.",
+        "quote": "Fiscal 2026 was another strong year for Nordson, with record sales while maintaining our best-in-class EBITDA margins."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO notes a dynamic macroeconomic and geopolitical environment but expects another year of strong, profitable growth.",
+        "quote": "While the macroeconomic and geopolitical environment can be dynamic as we look forward, our teams continue to stay close to our customers and execute with discipline."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the finish strong, cites records in every segment and expresses confidence in fiscal 2027, while noting a dynamic environment."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/72331-0000072331-26-000085.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/0000072331-26-000085-index.htm",
+    "saved_at": "2026-12-17T06:08:21+08:00"
+  },
+  {
+    "cik": "924383",
+    "company": "Genasys Inc.",
+    "accession": "0001193125-26-497524",
+    "release_date": "2026-12-15",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 21.384,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 21,384"
+      },
+      "operating_income": {
+        "value": 6.771,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 6,771"
+      },
+      "net_income": {
+        "value": 6.272,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 6,272"
+      },
+      "diluted_eps": {
+        "value": 0.14,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per common share - diluted | $ | 0.14"
+      }
+    },
+    "guidance": {
+      "text": "Genasys expects fiscal 2027 to be another solid year, with record revenue and adjusted EBITDA; it gives no figures.",
+      "quote": "our backlog, the orders we've received since year end, and a robust pipeline give us confidence in delivering record revenue and adjusted EBITDA"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fiscal 2026 revenue grew 50% to a record $61.2 million with the first full year of positive operating income since fiscal 2021.",
+        "quote": "Revenue grew 50% to a record $61.2 million, and we delivered our first full year of positive operating income since fiscal 2021."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says two years of cost management now show in the margins.",
+        "quote": "Two years of disciplined cost management are now evident in our margins"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects another solid year in fiscal 2027 while the company still works with PREPA on payments it is owed.",
+        "quote": "Looking ahead, we expect fiscal 2027 to be another solid year. While we continue to work with PREPA with respect to the payments we are owed under our Puerto Rico program"
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO expects the software business to keep moving towards breakeven.",
+        "quote": "We also expect our software business to continue its progress toward breakeven"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a turning point and expresses confidence in fiscal 2027, while noting payments still owed under the Puerto Rico program."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/924383-0001193125-26-497524.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/0001193125-26-497524-index.htm",
+    "saved_at": "2026-12-17T06:08:21+08:00"
   }
 ]
