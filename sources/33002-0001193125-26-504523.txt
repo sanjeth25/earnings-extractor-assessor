@@ -1,0 +1,111 @@
+Company: ENNIS, INC. (CIK 33002)
+Accession: 0001193125-26-504523
+Results released: 2026-12-21
+Press release: https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/ebf-ex99_1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/0001193125-26-504523-index.htm
+Saved: 2026-12-23T06:08:21+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ebf-ex99_1.htm EX-99.1
+Exhibit 99.1
+FOR IMMEDIATE RELEASE
+ENNIS, INC. REPORTS RESULTS FOR THE
+QUARTER ENDED NOVEMBER 30, 2026 AND DECLARES QUARTERLY DIVIDEND
+Midlothian, TX. December 21, 2026 -- Ennis, Inc. (the “Company”), (NYSE: EBF), today reported financial results for the quarter ended November 30, 2026. Highlights include:
+•
+Revenues were $100.0 million for the current quarter, a decrease of $0.2 million or 0.2% compared to the same quarter last year.
+•
+Earnings per diluted share for the current quarter were $0.39, compared to $0.42 for the same quarter last year.
+•
+Gross profit margin for the quarter was 30.4% compared to 31.9% for the same quarter last year.
+Financial Overview
+The Company’s revenues for the quarter ended November 30, 2026 were $100.0 million compared to $100.2 million for the same quarter last year, a decrease of $0.2 million, or 0.2%. Gross profit totaled $30.4 million, or 30.4% of revenues, as compared to $32.0 million, or 31.9% of revenues for the same quarter last year. Net earnings for the quarter were $9.9 million, or $0.39 per diluted share as compared to $10.8 million, or $0.42 per diluted share for the same quarter last year.
+The Company’s revenues for the nine-month period ended November 30, 2026 were $300.6 million compared to $296.0 million for the same period last year, an increase of $4.6 million or 1.6%. Gross profit totaled $92.0 million or 30.6% of revenues, as compared to $92.3 million or 31.2% of revenues for the same period last year. Net earnings for the nine-month period ended November 30, 2026 were $29.1 million, or $1.15 per diluted share compared to $33.8 million, or $1.31 per diluted share for the same period last year.
+Keith Walters, Chairman, Chief Executive Officer and President, commented, “Revenues were essentially unchanged from the prior-year quarter, while revenues for the first nine months increased $4.6 million, or 1.6%. Gross profit margin was 30.4% compared to 31.9% in the prior-year quarter, reflecting higher input costs. Compared to the preceding quarter, gross profit margin improved from 29.9% to 30.4%, and diluted earnings per share increased from $0.37 to $0.39. For the first nine months, gross profit margin was 30.6% compared to 31.2% in the same period last year. The prior-year nine-month period also benefited from a favorable litigation judgment.
+“Operating income was also affected by an approximately $800,000 increase in employee medical costs compared to the preceding quarter, as well as costs associated with consolidating manufacturing operations and relocating facilities as leases expire. We expect to incur additional moving and relocation costs as these transitions are completed. As part of these changes, one location will operate primarily as a paper storage and distribution facility to support bulk purchases of imported paper.
+“Effective November 1, 2026, we acquired the assets and business of Telemark Diversified Graphics, a thermal paper products manufacturer located in Sturgis, Michigan. Telemark sells through distributors serving banking, retail, gaming and other markets. Its addition expands our thermal paper capabilities and broadens the products available to our distributor network.
+“Our financial position remains strong. Operating cash flow increased to $47.6 million for the first nine months of the year compared to $34.9 million for the same period last year. Cash and cash equivalents increased by $22.1 million to $56.7 million at November 30, 2026 from $34.6 million at February 28, 2026. We continue to operate with no debt and have sufficient liquidity to support operations, pursue acquisition opportunities and return capital to shareholders through our quarterly dividend.”
+Non-GAAP Reconciliations
+To provide important supplemental information to both management and investors regarding financial and business trends used in assessing its results of operations, from time to time the Company reports the non-GAAP financial measure of EBITDA (EBITDA is calculated as net earnings before interest expense, tax expense, depreciation, and amortization). The Company may also report adjusted gross profit margin, adjusted earnings and adjusted diluted earnings per share, each of which is a non-GAAP financial measure.
+Management believes that these non-GAAP financial measures provide useful information to investors as a supplement to reported GAAP financial information. Management reviews these non-GAAP financial measures on a regular basis and uses them to evaluate and manage the performance of the Company’s operations. Other companies may calculate non-GAAP financial measures differently than the Company, which limits the usefulness of the Company’s non-GAAP measures for comparison with these other companies. While management believes the Company’s non-GAAP financial measures are useful in evaluating the Company, when this information is reported it should be considered as supplemental in nature and not as a substitute or an alternative for, or superior to, the related financial information prepared in accordance with GAAP. These measures should be evaluated only in conjunction with the Company’s comparable GAAP financial measures.
+The following table reconciles EBITDA, a non-GAAP financial measure, for the three- and nine-month periods ended November 30, 2026 and 2025 to the most comparable GAAP measure, net earnings (dollars in thousands).
+Three months ended | Nine months ended
+November 30, | November 30, | November 30, | November 30,
+2026 | 2025 | 2026 | 2025
+Net earnings | $ | 9,869 | $ | 10,827 | $ | 29,141 | $ | 33,779
+Income tax expense | 3,837 | 4,107 | 11,333 | 12,812
+Depreciation and amortization | 3,731 | 4,289 | 12,168 | 12,782
+EBITDA (non-GAAP) | $ | 17,437 | $ | 19,223 | $ | 52,642 | $ | 59,373
+% of sales | 17.4 | % | 19.2 | % | 17.5 | % | 20.1 | %
+In Other News
+On December 17, 2026, the Board of Directors declared a quarterly cash dividend of 26.25 cents per share on the Company’s common stock. The dividend is payable on February 5, 2027 to shareholders of record on January 8, 2027.
+About Ennis
+Founded in 1909, the Company is one of the largest private-label printed business product suppliers in the United States. Headquartered in Midlothian, Texas, Ennis has production and distribution facilities strategically located throughout the USA to serve the Company’s national network of distributors. Ennis manufactures and sells business forms, other printed business products, printed and electronic media, integrated forms and labels, presentation products, flex-o-graphic printing, advertising specialties, internal bank forms, plastic cards, secure and negotiable documents, specialty packaging, direct mail, envelopes, tags and labels and other custom products. For more information, visit www.ennis.com.
+Safe Harbor under the Private Securities Litigation Reform Act of 1995
+Certain statements that may be contained in this press release that are not historical facts are forward-looking statements that involve a number of known and unknown risks, uncertainties and other factors that could cause the actual results, performance or achievements of the Company to be materially different from any future results, performance or achievement expressed or implied by such forward-looking statements. The words “anticipate,” “preliminary,” “expect,” “believe,” “intend” and similar expressions identify forward-looking statements. The Private Securities Litigation Reform Act of 1995 provides a “safe harbor” for such forward-looking statements. In order to comply with the terms of the safe harbor, the Company notes that a variety of factors could cause actual results and experience to differ materially from the anticipated results or other expectations expressed in such forward-looking statements. These statements are subject to numerous uncertainties, which include, but are not limited to, the erosion of demand for our printed business documents as the result of digital technologies, risks or uncertainties related to the completion and integration of acquisitions, and the limited number of available suppliers and variability in the prices of paper and other raw materials. Other important information regarding factors that may affect the Company’s future performance is included in the public reports that the Company files with the Securities and Exchange Commission, including but not limited to, its Annual Report on Form 10-K for the fiscal year ended February 28, 2026. The Company does not undertake, and hereby disclaims, any duty or obligation to update or otherwise revise any forward-looking statements to reflect events or circumstances occurring after the date of this release, or to reflect the occurrence of unanticipated events, although its situation and circumstances may change in the future. You are cautioned not to place undue reliance on these forward-looking statements, which speak only as of the date hereof. The inclusion of any statement in this release does not constitute an admission by the Company or any other person that the events or circumstances described in such statement are material.
+For Further Information Contact:
+Mr. Keith S. Walters, Chairman, Chief Executive Officer and President
+Ms. Vera Burnett, Chief Financial Officer
+Mr. Dan Gus, General Counsel and Secretary
+Ennis, Inc.
+2441 Presidential Parkway
+Midlothian, Texas 76065
+Phone: (972) 775-9801
+Fax: (972) 775-9820
+www.ennis.com
+Ennis, Inc.
+Unaudited Condensed Consolidated Financial Information
+(In thousands, except share and per share amounts)
+Three months ended | Nine months ended
+Condensed Consolidated Operating Results | November 30, | November 30, | November 30, | November 30,
+2026 | 2025 | 2026 | 2025
+Net sales | $ | 100,018 | $ | 100,167 | $ | 300,637 | $ | 296,039
+Cost of goods sold | 69,611 | 68,215 | 208,655 | 203,757
+Gross profit | 30,407 | 31,952 | 91,982 | 92,282
+Selling, general and administrative | 16,929 | 16,990 | 51,348 | 51,656
+Loss (gain) from disposal of assets | 17 | (19 | ) | 7 | (19 | )
+Income from operations | 13,461 | 14,981 | 40,627 | 40,645
+Other (income) expense | (245 | ) | 47 | 153 | (5,946 | )
+Earnings before income taxes | 13,706 | 14,934 | 40,474 | 46,591
+Income tax expense | 3,837 | 4,107 | 11,333 | 12,812
+Net earnings | $ | 9,869 | $ | 10,827 | $ | 29,141 | $ | 33,779
+Weighted average common shares outstanding
+Basic | 25,295,170 | 25,439,979 | 25,281,652 | 25,708,846
+Diluted | 25,352,614 | 25,526,261 | 25,309,786 | 25,783,285
+Earnings per share
+Basic | $ | 0.39 | $ | 0.43 | $ | 1.15 | $ | 1.31
+Diluted | $ | 0.39 | $ | 0.42 | $ | 1.15 | $ | 1.31
+November 30, | February 28,
+Condensed Consolidated Balance Sheet Information | 2026 | 2026
+Assets
+Current assets
+Cash | $ | 56,650 | $ | 34,570
+Accounts receivable, net | 35,117 | 37,983
+Other receivables | 1,857 | 1,623
+Inventories, net | 55,197 | 54,895
+Prepaid expenses | 3,992 | 2,699
+Total Current Assets | 152,813 | 131,770
+Property, plant & equipment, net | 60,098 | 63,341
+Operating lease right-of-use assets, net | 9,376 | 9,503
+Goodwill and intangible assets, net | 139,947 | 145,418
+Other assets | 6,829 | 6,879
+Total Assets | $ | 369,063 | $ | 356,911
+Liabilities and Shareholders’ Equity
+Current liabilities
+Accounts payable | $ | 13,592 | $ | 14,291
+Accrued expenses | 20,181 | 16,846
+Current portion of operating lease liabilities | 3,379 | 4,244
+Total Current Liabilities | 37,152 | 35,381
+Other non-current liabilities | 13,794 | 12,798
+Total liabilities | 50,946 | 48,179
+Shareholders' equity | 318,117 | 308,732
+Total Liabilities and Shareholders' Equity | $ | 369,063 | $ | 356,911
+Nine months ended
+November 30, | November 30,
+Condensed Consolidated Cash Flow Information | 2026 | 2025
+Cash provided by operating activities | $ | 47,592 | $ | 34,859
+Cash used in investing activities | (6,267 | ) | (36,653 | )
+Cash used in financing activities | (19,245 | ) | (33,923 | )
+Net change in cash and cash equivalents | 22,080 | (35,717 | )
+Cash and cash equivalents at beginning of period | 34,570 | 67,000
+Cash and cash equivalents at end of period | $ | 56,650 | $ | 31,283
