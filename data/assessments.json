@@ -45839,5 +45839,662 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2026-12-24T06:37:31+08:00"
+  },
+  {
+    "accession": "0001193125-26-497524",
+    "cik": "924383",
+    "company": "Genasys Inc.",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (network blocked). The quote is in the release and holds revenues of 21,384 thousand."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (network blocked). The quote is in the release and holds income from operations of 6,771 thousand."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (network blocked). The quote is in the release and holds net income of 6,272 thousand."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (network blocked). The quote is in the release and holds diluted net income per share of $0.14."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers (21,384; 6,771; 6,272 thousand and $0.14). The 10-K check is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there. The release gives its outlook only in words (record revenue and adjusted EBITDA in fiscal 2027), and the watcher saved it with its quote."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: four figures, the outlook and four CEO claims, each with a quote in the release, and the Puerto Rico payments are flagged."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "21.384 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "operating_income": {
+        "extracted": "6.771 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "net_income": {
+        "extracted": "6.272 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "diluted_eps": {
+        "extracted": "0.14 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Tested on the release's statement of operations: fiscal 2026 revenues 61,249 against 40,757 thousand (+50%), and income from operations 3,665 against a loss of (16,810). The years before fiscal 2025 are not in its tables."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Tested on the release: fourth-quarter operating expenses fell to 7,019 from 7,260 thousand and gross margin rose to 64.5% from 50.3%. But the release credits the gross margin mainly to revenue mix and Puerto Rico timing, not to costs."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the latest trend in the release: fourth-quarter revenue 21,384 against 17,027 thousand and operating income 6,771 against 1,311. But the release says late Puerto Rico payments have hurt short-term liquidity."
+      },
+      "M4": {
+        "verdict": "cannot check",
+        "reason": "The release gives no software profit or loss. It says only that software revenue rose 21% to $2.6 million in the quarter, so progress toward breakeven cannot be tested."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "In the release, operating income was 6,771 against 1,311 thousand a year ago, net income 6,272 against a loss of (1,408), and revenue rose 26%. The watcher also notes the payments still owed."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 21.384,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 6.771,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 6.272,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.14,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 31.663860830527497,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 29.330340441451554,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fiscal 2026 revenue grew 50% to a record $61.2 million with the first full year of positive operating income since fiscal 2021.",
+        "quote": "Revenue grew 50% to a record $61.2 million, and we delivered our first full year of positive operating income since fiscal 2021.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says two years of cost management now show in the margins.",
+        "quote": "Two years of disciplined cost management are now evident in our margins",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects another solid year in fiscal 2027 while the company still works with PREPA on payments it is owed.",
+        "quote": "Looking ahead, we expect fiscal 2027 to be another solid year. While we continue to work with PREPA with respect to the payments we are owed under our Puerto Rico program",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO expects the software business to keep moving towards breakeven.",
+        "quote": "We also expect our software business to continue its progress toward breakeven",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a turning point and expresses confidence in fiscal 2027, while noting payments still owed under the Puerto Rico program."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-25T06:37:45+08:00"
+  },
+  {
+    "accession": "0001170010-26-000114",
+    "cik": "1170010",
+    "company": "CARMAX INC",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (network blocked). The quote is in the release and holds net sales and operating revenues of 6,680,302 thousand."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty. The release's statement of earnings has no operating income line, so there is nothing to extract."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (network blocked). The quote is in the release and holds net earnings of 82,371 thousand."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (network blocked). The quote is in the release and holds net earnings per diluted share of $0.58."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All three quotes are in the release and hold their numbers (6,680,302 and 82,371 thousand; $0.58). The 10-Q check is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All the figures the release gives are there; it has no operating income line. The retail unit margin guidance is saved, though not the rise of about $60 per unit expected in protection plan margins."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The figures can be used as they stand, but the extract leaves out the 17.7% fall in finance income and the $28.1 million pension charge. Without that charge and restructuring, EPS is $0.76. The analyst must open the release for these."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "6,680.302 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": "82.371 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "0.58 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Tested on the release's statement of earnings: net sales and operating revenues were 6,680,302 against 5,793,946 thousand a year ago, up 15.3%, as claimed."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Tested on the release's tables: net earnings rose 32.4% (82.4 against 62.2 million) and EPS 34.9%, comparable used units 13.5%, and SG&A per unit fell 10.9%. But CarMax Auto Finance income fell 17.7% to 143.8 million."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Tested on the release's table: SG&A 587.2 against 581.4 million (+1.0%), and SG&A per total unit $1,742 against $1,956, down $214 or 10.9%. SG&A was 8.8% of revenue against 10.0%."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "Outlook, consistent with the trend on a year ago in the release: revenue up 15.3% and net earnings up 32.4%. The previous quarter could not be read today, and the targets themselves cannot be tested."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "In the release, revenue rose 15.3%, net earnings 32.4% and EPS 34.9% on a year ago, and the net margin was 1.2% against 1.1%. That bears out a positive tone, though finance income fell 17.7%."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 6680.302,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 82.371,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.58,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 1.2330430570354454,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Total net revenues rose 15.3% to $6.7 billion compared with the same quarter last year.",
+        "quote": "Total net revenues rose 15.3% to $6.7 billion compared to the prior year’s third quarter.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says the quarter was marked by double-digit comparable used unit growth, SG&A leverage and robust growth in earnings.",
+        "quote": "These results were marked by double digit used unit comps, which significantly outpaced the industry, accelerating Extended Protection Plan margins, the expansion of CAF’s Tier 2 portfolio, meaningful SG&A leverage, the resumption of share repurchases, and robust growth in earnings.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "SG&A expenses rose 1.0% to $587.2 million, but fell per unit sold.",
+        "quote": "SG&A expenses increased 1.0% to $587.2 million, leveraging $214 per total unit, or 10.9%.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company is well placed to deliver its financial targets and longer-term growth.",
+        "quote": "We are well-positioned to deliver on our financial targets and unlock even more growth over the longer term.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of strong third quarter results, continued momentum and robust growth in earnings."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-25T06:37:45+08:00"
+  },
+  {
+    "accession": "0001193125-26-504523",
+    "cik": "33002",
+    "company": "ENNIS, INC.",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (network blocked). The quote is in the release and holds net sales of 100,018 thousand."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (network blocked). The quote is in the release and holds income from operations of 13,461 thousand."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (network blocked). The quote is in the release and holds net earnings of 9,869 thousand."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (network blocked). The quote is in the release and holds diluted earnings per share of $0.39."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers (100,018; 13,461; 9,869 thousand and $0.39). The 10-Q check is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there. The release gives no figures as guidance, and the expected relocation costs are saved as a claim."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: four figures and four CEO claims, each with a quote in the release, covering the lower gross margin and the extra costs."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "100.018 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "13.461 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "9.869 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "0.39 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Tested on the release's table: net sales were 100,018 against 100,167 thousand a year ago, down 0.1%, and nine-month sales 300,637 against 296,039 thousand, up 1.6%."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Tested on the release's table: gross profit 30,407 on sales of 100,018 thousand is 30.4%, against 31.9% a year ago. Cost of goods sold rose to 69,611 from 68,215 on flat sales, which fits higher input costs."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Tested on the release's table: income from operations fell 10.1% on a year ago (13,461 against 14,981 thousand), which fits extra costs. The medical and relocation costs are not in its tables, so their size cannot be tested."
+      },
+      "M4": {
+        "verdict": "cannot check",
+        "reason": "The release gives no amount for the moving and relocation costs, past or expected, and the fundamentals do not show them."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "The release is mixed. On a year ago sales were flat (-0.1%), operating income fell 10.1% and net earnings 8.8%. On the preceding quarter it says gross margin rose from 29.9% to 30.4% and EPS from $0.37 to $0.39."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 100.018,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 13.461,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 9.869,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.39,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 13.45857745605791,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 9.867223899698054,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says quarterly revenues were essentially unchanged from last year, while nine-month revenues rose 1.6%.",
+        "quote": "Revenues were essentially unchanged from the prior-year quarter, while revenues for the first nine months increased $4.6 million, or 1.6%.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says gross profit margin fell to 30.4% from 31.9% a year earlier because of higher input costs.",
+        "quote": "Gross profit margin was 30.4% compared to 31.9% in the prior-year quarter, reflecting higher input costs.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CEO says operating income was affected by higher employee medical costs and by consolidation and relocation costs.",
+        "quote": "Operating income was also affected by an approximately $800,000 increase in employee medical costs compared to the preceding quarter, as well as costs associated with consolidating manufacturing operations and relocating facilities as leases expire.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO expects more moving and relocation costs as the facility changes are completed.",
+        "quote": "We expect to incur additional moving and relocation costs as these transitions are completed.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO sets higher input, medical and relocation costs beside a strong financial position and margins that improved on the preceding quarter."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-25T06:37:45+08:00"
   }
 ]
