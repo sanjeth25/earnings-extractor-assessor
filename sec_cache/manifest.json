@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-27T09:00:16+08:00",
+  "fetched_at": "2026-12-28T08:55:52+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
     "start": "2026-12-21",
-    "end": "2026-12-26",
+    "end": "2026-12-27",
     "first_run": false,
     "note": null
   },
@@ -14,117 +14,117 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-26",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-27",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 765 ms"
+      "detail": "HTTP 200, 16 KB in 377 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 25 ms"
+      "detail": "HTTP 200, 148 KB in 126 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 17 ms"
+      "detail": "HTTP 200, 156 KB in 23 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 17 ms"
+      "detail": "HTTP 200, 153 KB in 22 ms"
     },
     {
-      "name": "Serapha Bio, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/index.json",
+      "name": "AFLAC INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 49 ms"
+      "detail": "HTTP 200, 2 KB in 59 ms"
     },
     {
-      "name": "Serapha Bio, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/d103009dex991.htm",
+      "name": "AFLAC INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/ex991-historicalresultsfin.htm",
       "ok": true,
-      "detail": "HTTP 200, 14 KB in 32 ms"
+      "detail": "HTTP 200, 685 KB in 68 ms"
     },
     {
-      "name": "Track Group, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/index.json",
+      "name": "DAILY JOURNAL CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 36 ms"
+      "detail": "HTTP 200, 1 KB in 29 ms"
     },
     {
-      "name": "Track Group, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm",
+      "name": "DAILY JOURNAL CORP filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 30 ms"
+      "detail": "HTTP 200, 10 KB in 109 ms"
     },
     {
-      "name": "Track Group, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/ex_1061442.htm",
+      "name": "DAILY JOURNAL CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/ex_1012224.htm",
       "ok": true,
-      "detail": "HTTP 200, 187 KB in 60 ms"
+      "detail": "HTTP 200, 184 KB in 27 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 29 ms"
+      "detail": "HTTP 200, 3,175 KB in 34 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 24 ms"
+      "detail": "HTTP 200, 4,447 KB in 35 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 24 ms"
+      "detail": "HTTP 200, 2,745 KB in 79 ms"
     },
     {
-      "name": "Serapha Bio, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001782303.json",
+      "name": "AFLAC INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004977.json",
       "ok": true,
-      "detail": "HTTP 200, 575 KB in 19 ms"
+      "detail": "HTTP 200, 5,252 KB in 2011 ms"
     },
     {
-      "name": "Track Group, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045942.json",
+      "name": "DAILY JOURNAL CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000783412.json",
       "ok": true,
-      "detail": "HTTP 200, 2,895 KB in 27 ms"
+      "detail": "HTTP 200, 2,138 KB in 31 ms"
     },
     {
       "name": "CARMAX INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001170010.json",
       "ok": true,
-      "detail": "HTTP 200, 4,153 KB in 21 ms"
+      "detail": "HTTP 200, 4,153 KB in 370 ms"
     },
     {
       "name": "ENNIS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000033002.json",
       "ok": true,
-      "detail": "HTTP 200, 3,207 KB in 403 ms"
+      "detail": "HTTP 200, 3,207 KB in 535 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000004977.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000033002.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000783412.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001045942.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001170010.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001782303.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_0001437749-26-040554-index.htm",
-    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_ex_1061442.htm",
-    "www.sec.gov_Archives_edgar_data_1045942_000143774926040554_index.json",
-    "www.sec.gov_Archives_edgar_data_1782303_000119312526507016_d103009dex991.htm",
-    "www.sec.gov_Archives_edgar_data_1782303_000119312526507016_index.json"
+    "www.sec.gov_Archives_edgar_data_4977_000162828026080871_ex991-historicalresultsfin.htm",
+    "www.sec.gov_Archives_edgar_data_4977_000162828026080871_index.json",
+    "www.sec.gov_Archives_edgar_data_783412_000143774926040702_0001437749-26-040702-index.htm",
+    "www.sec.gov_Archives_edgar_data_783412_000143774926040702_ex_1012224.htm",
+    "www.sec.gov_Archives_edgar_data_783412_000143774926040702_index.json"
   ]
 }
