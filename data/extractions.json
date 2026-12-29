@@ -3204,5 +3204,122 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/ebf-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/0001193125-26-504523-index.htm",
     "saved_at": "2026-12-23T06:08:21+08:00"
+  },
+  {
+    "cik": "783412",
+    "company": "DAILY JOURNAL CORP",
+    "accession": "0001437749-26-040702",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 27.0,
+        "unit": "USD millions",
+        "quote": "Total consolidated revenue for the fourth quarter of fiscal 2026 was $27.0 million, a 5.1% decrease from the $28.4 million reported in the prior-year quarter"
+      },
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Both operating businesses grew their revenues in fiscal 2026, and the company generated substantially more cash from operations.",
+        "quote": "Both of our operating businesses grew their revenues, we generated substantially more cash from operations, and we continued to invest in modernizing our products, systems and organizational capabilities."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Fourth-quarter revenue fell because consulting revenue at Journal Technologies was lower than in a strong prior-year quarter.",
+        "quote": "reflecting lower consulting revenue at Journal Technologies compared with a strong prior-year quarter"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "Market-value changes in the investment portfolio, not the operating businesses, materially affected the full-year net result.",
+        "quote": "our consolidated reported net results were materially impacted by mark-to-market changes in our investment portfolio, which reflects broad market movements rather than the underlying performance of our operating businesses."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO describes another year of good progress, \"although not without its challenges\", and says market movements materially affected net results."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/783412-0001437749-26-040702.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/ex_1012224.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
+    "saved_at": "2026-12-30T06:08:25+08:00"
+  },
+  {
+    "cik": "723531",
+    "company": "PAYCHEX INC",
+    "accession": "0000723531-26-000011",
+    "release_date": "2026-12-22",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 1626.0,
+        "unit": "USD millions",
+        "quote": "Total revenue | $ | 1,626.0"
+      },
+      "operating_income": {
+        "value": 573.8,
+        "unit": "USD millions",
+        "quote": "Operating income | $ | 573.8"
+      },
+      "net_income": {
+        "value": 401.1,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 401.1"
+      },
+      "diluted_eps": {
+        "value": 1.13,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 1.13"
+      }
+    },
+    "guidance": {
+      "text": "Paychex expects total revenue growth of 5% to 6% in fiscal 2027, unchanged from its previous outlook.",
+      "quote": "Total revenue growth | 5% to 6% | No change"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "HR advisory solutions drove steady normalised growth in the quarter.",
+        "quote": "Driven by continued strength in our HR advisory solutions, we delivered steady normalized growth this quarter as we lapped a couple of non-recurring prior-year headwinds"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "Strength in PEO led the company to raise its fiscal 2027 outlook for that category.",
+        "quote": "Continued strength in PEO, our highest lifetime value solution, gave us the confidence to raise our fiscal 2027 outlook for that category."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "Operating income was about flat, while adjusted operating income grew 1%.",
+        "quote": "Operating income remained relatively flat at $573.8 million, and adjusted operating income grew 1% to $656.9 million."
+      },
+      {
+        "id": "M4",
+        "topic": "margins",
+        "claim": "The operating margin was 35.3%, down from 36.7% a year earlier.",
+        "quote": "Operating margin was 35.3% compared to 36.7%"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO cites continued strength, steady normalised growth and confidence to raise the PEO outlook, while noting a more challenging environment for customers."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/723531-0000723531-26-000011.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/0000723531-26-000011-index.htm",
+    "saved_at": "2026-12-30T06:08:25+08:00"
   }
 ]

@@ -1,0 +1,114 @@
+Company: DAILY JOURNAL CORP (CIK 783412)
+Accession: 0001437749-26-040702
+Results released: 2026-12-23
+Press release: https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/ex_1012224.htm
+Filing: https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm
+Saved: 2026-12-30T06:08:25+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ex_1012224.htm EXHIBIT 99.1
+Exhibit 99.1
+Daily Journal Corporation Announces Fiscal Year 2026 Financial Results
+Fiscal Year 2026 Total Revenue of $96.2 Million, Reflecting a 10% Increase
+Year-Over-Year
+LOS ANGELES, Calif. – On December 23, 2026 – Daily Journal Corporation (Nasdaq: DJCO), a technology and publishing company, today announced financial results for the three months and fiscal year ended September 30, 2026. Total consolidated revenue for fiscal 2026 was $96.2 million, a 9.7% increase from $87.7 million reported in fiscal 2025, driven primarily by growth at Journal Technologies, Inc. (Journal Technologies). Total consolidated revenue for the fourth quarter of fiscal 2026 was $27.0 million, a 5.1% decrease from the $28.4 million reported in the prior-year quarter, reflecting lower consulting revenue at Journal Technologies compared with a strong prior-year quarter.
+“Fiscal 2026 was another year of good progress at Daily Journal, although not without its challenges. Both of our operating businesses grew their revenues, we generated substantially more cash from operations, and we continued to invest in modernizing our products, systems and organizational capabilities. I am particularly pleased with the continued growth in recurring licensing and maintenance revenues, which remain my favorite type of revenue, as well as the continued strong performance of our public service fee business. As always, our consolidated reported net results were materially impacted by mark-to-market changes in our investment portfolio, which reflects broad market movements rather than the underlying performance of our operating businesses.” said Steven Myhill-Jones, Chairman of the Board and Chief Executive Officer of Daily Journal Corporation.
+Financial Highlights:
+● | Total consolidated revenue for fiscal 2026 was $96.2 million, a 9.7% increase from $87.7 million in fiscal 2025.
+● | Journal Technologies, Inc. reported revenue of $77.6 million for fiscal 2026, a 10.9% increase from $69.9 million in fiscal 2025. Growth was driven by increases in other public service fees (34.7% to $20.9 million) and licensing and maintenance fees (11.9% to $35.5 million), partially offset by a 6.6% decrease in consulting fees to $21.2 million.
+● | The Traditional Business reported advertising and circulation revenues of $18.6 million for fiscal 2026, a 4.8% increase from $17.8 million in fiscal 2025.
+● | Consolidated income from operations for fiscal 2026 was $11.1 million, compared to $9.5 million in fiscal 2025.
+● | Consolidated net loss for fiscal 2026 was $54.5 million, or ($39.55) per basic and diluted share, compared to net income of $112.1 million, or $81.41 per basic and diluted share, in fiscal 2025. The year-over-year change was primarily driven by net unrealized losses on marketable securities of $90.9 million in fiscal 2026, representing a pre-tax impact of approximately ($66.00) per basic and diluted share, compared to net unrealized gains of $134.3 million in fiscal 2025, representing a pre-tax gain of approximately $97.50 per basic and diluted share.
+● | As of September 30, 2026, the Company’s marketable securities had a total fair market value of $402.1 million and included accumulated pretax unrealized gains of $263.0 million. The Company did not purchase or sell any marketable securities during fiscal 2026.
+● | Net cash provided by operating activities during fiscal 2026 was $23.7 million, compared to $13.3 million during fiscal 2025.
+● | Subsequent to fiscal year-end, the Company completed the sale of an office building in Los Angeles, repaid in full the $20.0 million outstanding balance of its margin loan using available cash, and acquired Revir Technologies, Inc., a software company based in Austin, Texas.
+1
+About Daily Journal Corporation
+Daily Journal Corporation, based in Los Angeles, publishes news for California and Arizona, produces specialized publications, and handles public notice advertising. Its subsidiary, Journal Technologies, Inc., provides case management software to courts, justice agencies, and government organizations across about 37 states and internationally, supporting electronic case management and related online services like e-filing and fee payments.
+Forward-looking Statements
+This press release includes “forward-looking statements” within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. Certain statements contained in this press release are “forward-looking” statements that involve risks and uncertainties that may cause actual future events or results to differ materially from those described in the forward-looking statements. Words such as “expects,” “intends,” “anticipates,” “should,” “believes,” “will,” “plans,” “estimates,” “may,” variations of such words and similar expressions are intended to identify such forward-looking statements. We disclaim any intention or obligation to revise any forward-looking statements whether as a result of new information, future developments, or otherwise. Although we believe that the expectations reflected in such forward-looking statements are reasonable, we can give no assurance that such expectations will prove to have been correct. Additional information concerning factors that could cause actual results to differ materially from those in the forward-looking statements is contained from time to time in documents we file with the Securities and Exchange Commission.
+For further information please contact us at:
+ir@dailyjournal.com
+2
+DAILY JOURNAL CORPORATION
+CONSOLIDATED BALANCE SHEETS
+(In thousands except share amounts)
+September 30, 2026 | September 30, 2025
+ASSETS
+Current assets:
+Cash and cash equivalents | $ | 41,712 | $ | 20,569
+Restricted cash | 2,349 | 2,269
+Marketable securities at fair value | 402,057 | 492,995
+Accounts receivable, net | 18,475 | 21,011
+Prepaid expenses and other current assets | 2,145 | 996
+Assets held for sale | 3,461 | —
+Total current assets | 470,199 | 537,840
+Property and equipment, net | 5,487 | 8,893
+Non-qualified deferred compensation plan – trust account asset value | 2,224 | 1,385
+Total assets | $ | 477,910 | $ | 548,118
+LIABILITIES AND STOCKHOLDERS’ EQUITY
+Current liabilities:
+Accounts payable | $ | 9,717 | $ | 7,071
+Accrued liabilities | 14,481 | 12,518
+Investment margin account borrowings | 20,000 | —
+Note payable collateralized by real estate | 175 | 169
+Income taxes | 69 | 879
+Deferred revenue | 23,293 | 18,169
+Total current liabilities | 67,735 | 38,806
+Investment margin account borrowings | — | 22,000
+Long-term note payable collateralized by real estate | 612 | 787
+Long-term deferred revenue | 1,248 | 994
+Long-term accrued liabilities | 4,174 | 5,547
+Accrued non-qualified deferred compensation | 2,290 | 1,590
+Deferred income taxes | 65,166 | 87,333
+Total liabilities | 141,225 | 157,057
+Stockholders’ Equity
+Common stock, $0.01 par value; 5,000,000 shares authorized; 1,805,179 and 1,805,053 shares issued, and 427,227 and 427,627 treasury shares, and 1,377,952 and 1,377,426 shares outstanding as of September 30, 2026 and September 30, 2025, respectively. | 14 | 14
+Additional paid-in capital | 2,247 | 2,097
+Accumulated other comprehensive loss | (37 | ) | —
+Retained earnings | 334,461 | 388,950
+Total stockholders’ equity | 336,685 | 391,061
+Total liabilities and stockholders’ equity | $ | 477,910 | $ | 548,118
+3
+DAILY JOURNAL CORPORATION
+CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME
+(in thousands, except share and per share amounts)
+Year Ended September 30,
+2026 | 2025
+Revenues
+Licensing and maintenance fees | $ | 35,506 | $ | 31,720
+Consulting fees | 21,225 | 22,735
+Other public service fees | 20,853 | 15,483
+Advertising | 14,217 | 13,493
+Circulation | 4,396 | 4,269
+Total revenues | 96,197 | 87,700
+Operating expenses:
+Salaries and employee benefits | 59,300 | 57,466
+Agency commissions | 1,412 | 1,277
+Outside services | 7,344 | 8,087
+Postage and delivery expenses | 1,054 | 774
+Newsprint and printing expenses | 649 | 639
+Equipment maintenance and software | 325 | 1,542
+Credit card merchant discount fees | 2,763 | 2,308
+Other general and administrative expenses | 12,233 | 6,079
+Total operating expenses | 85,080 | 78,172
+Income from operations | 11,117 | 9,528
+Other income (expenses)
+Dividends and interest income | 7,032 | 7,459
+Net unrealized gains (losses) on marketable securities | (90,938 | ) | 134,304
+Net unrealized gains on non-qualified compensation plan | 216 | 64
+Interest expense | (925 | ) | (1,381 | )
+Other income | 138 | 113
+Income (loss) before taxes | (73,360 | ) | 150,087
+Income tax benefit (expense) | 18,871 | (37,950 | )
+Net income (loss) | (54,489 | ) | 112,137
+Other comprehensive income (loss):
+Foreign currency translation adjustments | (37 | ) | —
+Net income (loss) and comprehensive income (loss) | $ | (54,526 | ) | $ | 112,137
+Earnings (losses) per share:
+Basic | $ | (39.55 | ) | $ | 81.41
+Diluted | $ | (39.55 | ) | $ | 81.41
+Shares used in computing earnings (losses) per share:
+Basic | 1,377,769 | 1,377,426
+Diluted | 1,377,769 | 1,377,503
+4
