@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T09:50:30+08:00",
+  "fetched_at": "2026-12-30T10:11:02+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -9,56 +9,92 @@
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 8,
-  "answered": 8,
+  "requests": 14,
+  "answered": 14,
   "sources": [
     {
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-28&enddt=2026-12-29",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 35 ms"
+      "detail": "HTTP 200, 7 KB in 44 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 31 ms"
+      "detail": "HTTP 200, 148 KB in 29 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 26 ms"
+      "detail": "HTTP 200, 156 KB in 18 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 17 ms"
+      "detail": "HTTP 200, 153 KB in 16 ms"
+    },
+    {
+      "name": "21Shares Dogecoin ETF filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/2064314/000121390026133586/index.json",
+      "ok": true,
+      "detail": "HTTP 200, 1 KB in 75 ms"
+    },
+    {
+      "name": "21Shares Dogecoin ETF press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/2064314/000121390026133586/ea031672801ex99-1.htm",
+      "ok": true,
+      "detail": "HTTP 200, 15 KB in 65 ms"
+    },
+    {
+      "name": "21Shares Solana Staking ETF filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/index.json",
+      "ok": true,
+      "detail": "HTTP 200, 1 KB in 94 ms"
+    },
+    {
+      "name": "21Shares Solana Staking ETF press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea031672601ex99-1.htm",
+      "ok": true,
+      "detail": "HTTP 200, 16 KB in 74 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 28 ms"
+      "detail": "HTTP 200, 3,175 KB in 30 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 100 ms"
+      "detail": "HTTP 200, 4,447 KB in 19 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 68 ms"
+      "detail": "HTTP 200, 2,745 KB in 19 ms"
+    },
+    {
+      "name": "21Shares Dogecoin ETF company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002064314.json",
+      "ok": true,
+      "detail": "HTTP 200, 42 KB in 104 ms"
+    },
+    {
+      "name": "21Shares Solana Staking ETF company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002028834.json",
+      "ok": true,
+      "detail": "HTTP 200, 47 KB in 116 ms"
     },
     {
       "name": "ENNIS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000033002.json",
       "ok": true,
-      "detail": "HTTP 200, 3,207 KB in 508 ms"
+      "detail": "HTTP 200, 3,207 KB in 352 ms"
     }
   ],
   "files": [
@@ -66,9 +102,15 @@
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0002028834.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0002064314.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
-    "efts.sec.gov_search-index_from0.json"
+    "efts.sec.gov_search-index_from0.json",
+    "www.sec.gov_Archives_edgar_data_2028834_000121390026133568_ea031672601ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_2028834_000121390026133568_index.json",
+    "www.sec.gov_Archives_edgar_data_2064314_000121390026133586_ea031672801ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_2064314_000121390026133586_index.json"
   ]
 }
