@@ -3321,5 +3321,81 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/0000723531-26-000011-index.htm",
     "saved_at": "2026-12-30T06:08:25+08:00"
+  },
+  {
+    "cik": "2064314",
+    "company": "21Shares Dogecoin ETF",
+    "accession": "0001213900-26-133586",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "no quarterly figures (fund closure release)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "21shares will close and liquidate three US-listed ETFs, including this one, after a routine review of its US products.",
+        "quote": "today announced that it will close and liquidate three U.S.-listed ETFs (each a “Trust” and collectively the “Trusts”). The decision follows a routine review of 21shares’ U.S. product suite."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "Shares of the three ETFs are expected to stop trading at the close on 28 January 2027.",
+        "quote": "shares of the Trusts are expected to cease trading on their respective exchanges at the close of regular trading on January 28, 2027."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release announces the closure in plain, factual terms, calls the review routine and quotes no executive."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/2064314-0001213900-26-133586.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2064314/000121390026133586/ea031672801ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2064314/000121390026133586/0001213900-26-133586-index.htm",
+    "saved_at": "2026-12-31T06:08:28+08:00"
+  },
+  {
+    "cik": "2028834",
+    "company": "21Shares Solana Staking ETF",
+    "accession": "0001213900-26-133568",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "no quarterly figures (fund closure release)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "21shares will close and liquidate three US-listed ETFs, including this one, after a routine review of its US products.",
+        "quote": "today announced that it will close and liquidate three U.S.-listed ETFs (each a “Trust” and collectively the “Trusts”). The decision follows a routine review of 21shares’ U.S. product suite."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "Shares of the three ETFs are expected to stop trading at the close on 28 January 2027.",
+        "quote": "shares of the Trusts are expected to cease trading on their respective exchanges at the close of regular trading on January 28, 2027."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release announces the closure in plain, factual terms, calls the review routine and quotes no executive."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/2028834-0001213900-26-133568.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea031672601ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/0001213900-26-133568-index.htm",
+    "saved_at": "2026-12-31T06:08:28+08:00"
   }
 ]
