@@ -50339,5 +50339,618 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2027-01-01T06:37:43+08:00"
+  },
+  {
+    "accession": "0001193125-26-504523",
+    "cik": "33002",
+    "company": "ENNIS, INC.",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (SEC address blocked, cache too old). The quote is in the release and holds net sales of 100,018 thousand."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (SEC address blocked, cache too old). The quote is in the release and holds income from operations of 13,461 thousand."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (SEC address blocked, cache too old). The quote is in the release and holds net earnings of 9,869 thousand."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The filed figures could not be read today (SEC address blocked, cache too old). The quote is in the release and holds diluted earnings per share of $0.39."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers (100,018; 13,461; 9,869 thousand and $0.39). The 10-Q check is still to come: the filed figures could not be read today."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there. The release gives no figures as guidance, and the expected relocation costs are saved as a claim."
+      },
+      "S3": {
+        "score": 5,
+        "reason": "Usable as it stands: four figures and four CEO claims, each with a quote in the release, covering the lower gross margin and the extra costs."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "100.018 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "operating_income": {
+        "extracted": "13.461 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "net_income": {
+        "extracted": "9.869 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      },
+      "diluted_eps": {
+        "extracted": "0.39 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403))."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Tested on the release's table: quarterly net sales were 100,018 against 100,167 thousand a year ago, down 0.1%, and nine-month sales were 300,637 against 296,039 thousand, up 1.6%."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Tested on the release's table: gross profit of 30,407 on sales of 100,018 thousand is 30.4%, against 31,952 on 100,167 thousand, or 31.9%, a year ago. The table does not show input costs separately."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Tested on the release's table: income from operations fell 10.1% on a year ago, to 13,461 from 14,981 thousand, which fits extra costs. The $800,000 medical cost rise is against the preceding quarter, which the claim does not say."
+      },
+      "M4": {
+        "verdict": "cannot check",
+        "reason": "The release gives no amount for the moving and relocation costs, past or expected, and the fundamentals do not show them."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Tested on the release: on a year ago sales were flat (-0.1%), operating income fell 10.1% and net earnings 8.8%, while EPS rose to $0.39 from $0.37 in the preceding quarter and nine-month operating cash flow rose to $47.6 from $34.9 million."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 100.018,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 13.461,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 9.869,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.39,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 13.45857745605791,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 9.867223899698054,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says quarterly revenues were essentially unchanged from last year, while nine-month revenues rose 1.6%.",
+        "quote": "Revenues were essentially unchanged from the prior-year quarter, while revenues for the first nine months increased $4.6 million, or 1.6%.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says gross profit margin fell to 30.4% from 31.9% a year earlier because of higher input costs.",
+        "quote": "Gross profit margin was 30.4% compared to 31.9% in the prior-year quarter, reflecting higher input costs.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CEO says operating income was affected by higher employee medical costs and by consolidation and relocation costs.",
+        "quote": "Operating income was also affected by an approximately $800,000 increase in employee medical costs compared to the preceding quarter, as well as costs associated with consolidating manufacturing operations and relocating facilities as leases expire.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO expects more moving and relocation costs as the facility changes are completed.",
+        "quote": "We expect to incur additional moving and relocation costs as these transitions are completed.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO sets higher input, medical and relocation costs beside a strong financial position and margins that improved on the preceding quarter."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-02T06:37:29+08:00"
+  },
+  {
+    "accession": "0001213900-26-133586",
+    "cik": "2064314",
+    "company": "21Shares Dogecoin ETF",
+    "period_end": "2026-09-30",
+    "period_label": "no quarterly figures (fund closure release)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty, and rightly: the release announces a fund closure and gives no revenue."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty, and rightly: the release announces a fund closure and gives no operating income."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty, and rightly: the release announces a fund closure and gives no net income."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty, and rightly: the release announces a fund closure and gives no earnings per share."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was recorded, and rightly: the release is a fund closure notice with no results. Both claims' quotes are in the release. There is no figure to check against a 10-Q."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are empty, but the release gives none of them and no guidance, so no figure is missing."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The closure and the last trading day are clear. But the extract leaves out the liquidation on 4 February 2027, the cash payment at net asset value, and that holders cannot sell on the exchange between the two dates."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release, which names the three funds (TETH, TSOL and TDOG). A closure decision is not something the fundamentals can test, and the release has no financial tables."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release and holds the date, 28 January 2027. It is a plan for a future date, and neither the fundamentals nor the release's figures can test it."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "No figures exist to test the tone, so this rests on the text alone: the release gives the closure and its dates factually, calls the review routine and makes no claim about results."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "21shares will close and liquidate three US-listed ETFs, including this one, after a routine review of its US products.",
+        "quote": "today announced that it will close and liquidate three U.S.-listed ETFs (each a “Trust” and collectively the “Trusts”). The decision follows a routine review of 21shares’ U.S. product suite.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "Shares of the three ETFs are expected to stop trading at the close on 28 January 2027.",
+        "quote": "shares of the Trusts are expected to cease trading on their respective exchanges at the close of regular trading on January 28, 2027.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The release announces the closure in plain, factual terms, calls the review routine and quotes no executive."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-02T06:37:29+08:00"
+  },
+  {
+    "accession": "0001213900-26-133568",
+    "cik": "2028834",
+    "company": "21Shares Solana Staking ETF",
+    "period_end": "2026-09-30",
+    "period_label": "no quarterly figures (fund closure release)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty, and rightly: the release announces a fund closure and gives no revenue."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty, and rightly: the release announces a fund closure and gives no operating income."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty, and rightly: the release announces a fund closure and gives no net income."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left this figure empty, and rightly: the release announces a fund closure and gives no earnings per share."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was recorded, and rightly: the release is a fund closure notice with no results. Both claims' quotes are in the release. There is no figure to check against a 10-Q."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are empty, but the release gives none of them and no guidance, so no figure is missing."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The closure and the last trading day are clear. But the extract leaves out the liquidation on 4 February 2027, the cash payment at net asset value, and that holders cannot sell on the exchange between the two dates."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release, which names the three funds (TETH, TSOL and TDOG). A closure decision is not something the fundamentals can test, and the release has no financial tables."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release and holds the date, 28 January 2027. It is a plan for a future date, and neither the fundamentals nor the release's figures can test it."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "No figures exist to test the tone, so this rests on the text alone: the release gives the closure and its dates factually, calls the review routine and makes no claim about results."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "21shares will close and liquidate three US-listed ETFs, including this one, after a routine review of its US products.",
+        "quote": "today announced that it will close and liquidate three U.S.-listed ETFs (each a “Trust” and collectively the “Trusts”). The decision follows a routine review of 21shares’ U.S. product suite.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "Shares of the three ETFs are expected to stop trading at the close on 28 January 2027.",
+        "quote": "shares of the Trusts are expected to cease trading on their respective exchanges at the close of regular trading on January 28, 2027.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The release announces the closure in plain, factual terms, calls the review routine and quotes no executive."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-02T06:37:29+08:00"
   }
 ]
